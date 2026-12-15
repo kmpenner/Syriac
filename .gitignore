@@ -39,3 +39,4 @@ course/make_assessments.py
 benchmark/syriac_bench.jsonl
 benchmark/results/
 .~lock.*#
+__pycache__/
