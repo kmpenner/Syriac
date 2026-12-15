@@ -68,21 +68,17 @@ def format_prompt(it: dict) -> str:
     return it["prompt"]
 
 
-def call_openrouter(model: str, prompt: str, temperature: float = 0.0) -> str:
+EFFORT_LADDER = ["none", "minimal", "low", "medium", "high"]
+_EFFORT_USED: dict = {}   # model -> effort the endpoint accepted
+
+
+def _post(payload: dict) -> dict:
     api_key = os.environ.get("OPENROUTER_API_KEY")
     if not api_key:
         sys.exit("Error: OPENROUTER_API_KEY environment variable is not set.")
-    payload = json.dumps({
-        "model": model,
-        "temperature": temperature,
-        "messages": [
-            {"role": "system", "content": SYSTEM_PROMPT},
-            {"role": "user", "content": prompt},
-        ],
-    }).encode("utf-8")
     req = urllib.request.Request(
         "https://openrouter.ai/api/v1/chat/completions",
-        data=payload,
+        data=json.dumps(payload).encode("utf-8"),
         headers={
             "Authorization": f"Bearer {api_key}",
             "Content-Type": "application/json",
@@ -91,16 +87,40 @@ def call_openrouter(model: str, prompt: str, temperature: float = 0.0) -> str:
         },
         method="POST",
     )
-    for attempt in range(3):
+    with urllib.request.urlopen(req, timeout=180) as resp:
+        return json.loads(resp.read().decode("utf-8"))
+
+
+def call_openrouter(model: str, prompt: str, effort: str | None = None, temperature: float = 0.0) -> dict:
+    """Returns {response, effort_requested, effort_used, cost_usd, usage}. If the endpoint rejects the
+    requested effort (HTTP 400 about reasoning), climb the ladder and remember what it accepted."""
+    out = {"effort_requested": effort, "effort_used": None, "cost_usd": None, "usage": None}
+    eff = _EFFORT_USED.get(model, effort)
+    t0 = time.monotonic()
+    for attempt in range(5):
+        payload = {"model": model, "temperature": temperature, "usage": {"include": True},
+                   "messages": [{"role": "system", "content": SYSTEM_PROMPT}, {"role": "user", "content": prompt}]}
+        if eff:
+            payload["reasoning"] = {"effort": eff}
         try:
-            with urllib.request.urlopen(req, timeout=90) as resp:
-                data = json.loads(resp.read().decode("utf-8"))
-                return data["choices"][0]["message"]["content"].strip()
-        except (urllib.error.URLError, TimeoutError, KeyError) as e:
-            if attempt == 2:
-                return f"[API_ERROR: {e}]"
-            time.sleep(2 ** attempt)
-    return "[API_ERROR]"
+            data = _post(payload)
+            if eff:
+                _EFFORT_USED.setdefault(model, eff)
+            u = data.get("usage") or {}
+            out.update(effort_used=eff, cost_usd=u.get("cost"), usage=u, latency_s=round(time.monotonic() - t0, 2),
+                       response=(data["choices"][0]["message"].get("content") or "").strip())
+            return out
+        except urllib.error.HTTPError as e:
+            body = e.read().decode("utf-8", "replace")[:300]
+            if e.code == 400 and eff in EFFORT_LADDER and eff != EFFORT_LADDER[-1] and "reason" in body.lower():
+                eff = EFFORT_LADDER[EFFORT_LADDER.index(eff) + 1]
+                continue
+            err = f"HTTP {e.code}: {body}"
+        except (urllib.error.URLError, TimeoutError, KeyError, IndexError) as e:
+            err = repr(e)
+        time.sleep(2 ** min(attempt, 3))
+    out.update(effort_used=eff, latency_s=round(time.monotonic() - t0, 2), response=f"[API_ERROR: {err}]")
+    return out
 
 
 def call_llm_cli(model: str, prompt: str) -> str:
@@ -149,6 +169,15 @@ def extract_mc_letter(response: str) -> str:
     m = re.match(r"^\(?([A-D])\)?[\.\:\)]", r, re.I)
     if m:
         return m.group(1).upper()
+    m = re.match(r"^\*\*\(?([A-D])\)?[\.\:\)]?\*\*", r)          # **C** first
+    if m:
+        return m.group(1)
+    m = re.search(r"(?:^|\n)\s*(?:\*\*)?\(?([A-D])\)?[\.\)]?(?:\*\*)?\s*$", r)   # letter alone on the last line
+    if m:
+        return m.group(1)
+    m = re.search(r"\bSo\s+\(?([A-D])\)?\.?\s*$", r)
+    if m:
+        return m.group(1)
     return "?"
 
 
@@ -215,6 +244,14 @@ def write_diagnostic_report(run_dir: str, model_label: str, records: list):
         f"# Syriac Diagnostic Benchmark Report: `{model_label}`",
         "",
         f"Generated: {datetime.datetime.now().strftime('%Y-%m-%d %H:%M:%S')}",
+        "",
+        f"Reasoning effort requested: {records[0].get('effort_requested') or 'not sent (provider default)'}; "
+        f"used: {', '.join(sorted({str(r.get('effort_used')) for r in records}))}. "
+        f"Answer cost: ${sum(r.get('cost_usd') or 0 for r in records):.4f}"
+        f" ({sum(1 for r in records if r.get('cost_usd') is None)} items without a reported cost). "
+        f"Latency: {sum(r.get('latency_s') or 0 for r in records):.0f} s summed over calls, "
+        f"median {sorted(r.get('latency_s') or 0 for r in records)[len(records)//2]:.1f} s per item. "
+        f"API errors: {sum(1 for r in records if str(r.get('response','')).startswith('[API_ERROR'))}.",
         "",
         "## 1. Executive Scoreboard",
         "",
@@ -321,6 +358,8 @@ def main():
     ap.add_argument("--suite", choices=["all", "mc", "production", "translation"], default="all")
     ap.add_argument("--limit", type=int, default=0, help="Optional cap on number of items")
     ap.add_argument("--workers", type=int, default=8, help="Concurrent API workers (default 8)")
+    ap.add_argument("--effort", default=None, choices=EFFORT_LADDER,
+                    help="OpenRouter reasoning effort; climbs the ladder if the endpoint rejects it. Default: not sent")
     ap.add_argument("--dry-run", action="store_true", help="Run with deterministic mock responses")
     args = ap.parse_args()
 
@@ -330,6 +369,8 @@ def main():
     items = load_items(args.suite, args.limit)
     ts = datetime.datetime.now().strftime("%Y%m%d_%H%M%S")
     safe_model = re.sub(r"[^a-zA-Z0-9._-]+", "_", "dry_run" if args.dry_run else args.model)
+    if args.effort and not args.dry_run:
+        safe_model += f"_{args.effort}"
     run_dir = os.path.join(RESULTS_DIR, f"{ts}_{safe_model}")
     os.makedirs(run_dir, exist_ok=True)
 
@@ -339,14 +380,16 @@ def main():
     def eval_one(idx_it):
         idx, it = idx_it
         prompt = format_prompt(it)
+        meta = {}
         if args.dry_run:
             response = call_mock(it, random.Random(42 + idx))
         elif args.provider == "openrouter":
-            response = call_openrouter(args.model, prompt)
+            meta = call_openrouter(args.model, prompt, args.effort)
+            response = meta.pop("response")
         else:
             response = call_llm_cli(args.model, prompt)
         grade = grade_item(it, response)
-        return idx, {**it, "response": response, **grade}
+        return idx, {**it, "response": response, **grade, **meta}
 
     records = [None] * len(items)
     if args.dry_run or args.workers <= 1:
