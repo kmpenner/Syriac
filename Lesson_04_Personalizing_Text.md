@@ -145,7 +145,7 @@ Family and body parts are the most common nouns to receive pronominal suffixes. 
 | ܒܪ / ܒܪܐ | bar / brā | Son | ber(y) (my son; note the vowel: *breh* his son, *brāk* your son) |
 | ܒܪܬ / ܒܪܬܐ | bart / bartā | Daughter | brat(y) (my daughter) |
 | ܐܚ / ܐܚܐ | ʾaḥ / ʾaḥā | Brother | ʾaḥ(y) (my brother) |
-| ܐܝܕ / ܐܝܕܐ | ʾīd / ʾīdā | Hand (f) | ʾīd(y) (my hand) |
+| ܝܕ / ܐܝܕܐ | yad / ʾīdā | Hand (f) | ʾīd(y) (my hand; initial *ʾī-* returns with suffixes) |
 | ܪܝܫ / ܪܝܫܐ | rēš / rēšā | Head (m) | rēš(y) (my head) |
 | ܩܠ / ܩܠܐ | qāl / qālā | Voice (m) | qāl(y) (my voice) |
 | ܠܒܘܫ / ܠܒܘܫܐ| lbūš / lbūšā | Garment | lbūš(y) (my garment) |
@@ -371,7 +371,7 @@ The following 17 words supplement this lesson's vocabulary for family, the body,
 | ܬܠܓܐ | talgā | m. noun | snow | |
 | ܐܠܥܐ | ʾelʿā | f. noun | rib, side | |
 | ܥܛܡܐ | ʿaṭmā | f. noun | thigh, side | |
-| ܕܪܥܐ | darʿā | f. noun | arm | |
+| ܕܪܥܐ | drāʿā | m./f. noun | arm | |
 | ܫܩܐ | šāqā | f. noun | leg, shin, calf | |
 | ܚܬܢܐ | ḥatnā | m. noun | bridegroom | |
 | ܟܠܬܐ | kaltā | f. noun | bride | |

@@ -96,7 +96,7 @@ Here is how the 3rd person masculine singular Perfect (*qṭal*, "he killed") ta
 | **them (3 m.pl.)** | ܐܢܘܢ (ʾennōn) | ܩܛܠ ܐܢܘܢ | qṭal ʾennōn | he killed them (m) |
 | **them (3 f.pl.)** | ܐܢܝܢ (ʾennēn) | ܩܛܠ ܐܢܝܢ | qṭal ʾennēn | he killed them (f) |
 
-*Note: Suffixes are also attached to Imperfect and Imperative forms. On the 2 m.sg. imperative of a strong verb, the 1 c.sg. suffix takes the form `-ayn(y)`: Peal ܦܪܘܩܝܢܝ (*pruqayn(y)*, "save me!"). A III-Yodh imperative ends in a vowel, and the suffix attaches to it directly: Paael ܐܣܐ (*ʾassā*, "heal!") gives ܐܣܢܝ (*ʾassān(y)*, "heal me!"), just as ܚܘܐ (*ḥawwā*, "show!") gives ܚܘܢܝ (*ḥawwān(y)*, "show me!"). Compare these with the 3 m.sg. perfects ܦܪܩܢܝ (*parqan(y)*, "he saved me") and ܐܣܝܢܝ (*ʾassyan(y)*, "he healed me").*
+*Note: Suffixes are also attached to Imperfect and Imperative forms. On the 2 m.sg. imperative of a strong verb, the 1 c.sg. suffix takes the form `-ayn(y)`: Peal ܦܪܘܩܝܢܝ (*pruqayn(y)*, "save me!"). A III-Yodh imperative ends in a vowel, and the suffix attaches to it directly: Paael ܐܣܐ (*ʾassā*, "heal!") gives ܐܣܢܝ (*ʾassān(y)*, "heal me!", as in Peshitta Jer 17:14 and Ps 6:2 — note that unvocalized ܐܣܢܝ in lexicons also overlaps with the rare Aphel *ʾasnī*, "disfigure"), just as ܚܘܐ (*ḥawwā*, "show!") gives ܚܘܢܝ (*ḥawwān(y)*, "show me!"). Compare these with the 3 m.sg. perfects ܦܪܩܢܝ (*parqan(y)*, "he saved me") and ܐܣܝܢܝ (*ʾassyan(y)*, "he healed me").*
 
 ---
 
@@ -154,8 +154,8 @@ w-b-yawmā (and-in-day) haw (that) npal (fell) malkā (the-king) b-kūrhānā (i
 **Sentence 2**
 
 ܘܐܬܐ ܠܘܬ ܝܘܚܢܢ ܘܢܦܠ ܩܕܡܘܗܝ ܘܐܡܪ ܠܗ
-w-ʾetā l-wāt Yūḥannan, w-npal qdāmaw(hy), w-ʾemar l-eh:
-w-ʾetā (and-came) l-wāt (to-the-presence-of) Yūḥannan (John), w-npal (and-fell) qdāmaw(hy) (before-him), w-ʾemar (and-said) l-eh (to-him):
+w-ʾetā lwāt Yūḥannan, w-npal qdāmaw(hy), w-ʾemar leh:
+w-ʾetā (and-came) lwāt (to-the-presence-of) Yūḥannan (John), w-npal (and-fell) qdāmaw(hy) (before-him), w-ʾemar (and-said) leh (to-him):
 → And he came to Yukhannan, and fell before him, and said to him:
 
 **Sentence 3**
@@ -182,10 +182,10 @@ qrā (called [3msg Peal Perf. of q-r-y]) Yūḥannan (John) l-ʾAlāhā (upon-Go
 
 **Sentence 6**
 
-ܐܠܗܐ ܦܪܘܩܝܢܝ ܗܫܐ
-ʾAlāhā, pruqayn(y) hāšā.
-ʾAlāhā (O-God), pruqayn(y) (save-me! [Peal imperative of p-r-q + 1 c.sg. suffix]) hāšā (now).
-→ "O God, save me now!"
+ܐܠܗܐ ܦܪܘܩ ܠܡܠܟܐ ܗܫܐ
+ʾAlāhā, prūq l-malkā hāšā.
+ʾAlāhā (O-God), prūq (save! [Peal imperative of p-r-q]) l-malkā (the-king) hāšā (now).
+→ "O God, save the king now!"
 
 **Sentence 7**
 
@@ -261,7 +261,7 @@ Re-read Section 7 and answer:
 1. Root: *q-ṭ-l*. Enclitic object: 3rd m.pl (*ʾennōn*, them). He killed them.
 2. Root: *p-r-q*. Suffix: 1st c.sg (*-an(y)*, me). He delivered me.
 3. Root: *ʾ-s-y*. Suffix: 2nd m.sg (*-āk*, you). He healed you.
-4. Root: *q-r-y*. Suffix: 3rd m.sg (*-yhy*, him). He called him.
+4. Root: *q-r-y*. Suffix: 3rd m.sg (*-y(hy)*, him). He called him.
 
 **Exercise 2: Conjugation Drill**
 

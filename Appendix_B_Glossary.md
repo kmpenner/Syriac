@@ -31,13 +31,14 @@ All 420 words taught in Lessons 0–12, in Syriac alphabetical order. The last c
 | ܐܠܐ | ʾellā | but rather, except | particle | 6 |
 | ܐܠܒܫ | ʾalbeš | to clothe | verb, Aphel, root l-b-š | 5 |
 | ܐܠܗܐ | ʾAlāhā | God | noun, m | 0 |
-| ܐܠܥܐ | ʾelʿā | rib, side | noun, f, Peal | 4 |
-| ܐܠܦ | ʾallep | to teach | verb, Paael, root ʾ-l-p | 6 |
+| ܐܠܥܐ | ʾelʿā | rib, side | noun, f | 4 |
+| ܐܠܦ | ʾallep | to teach | verb, Paael, root y-l-p | 6 |
 | ܐܡܐ | ʾemmā | mother | noun, f | 4 |
 | ܐܡܝܢܘܬܐ | ʾammīnūtā | steadfastness, constancy | noun, f, root ʾ-m-n | 9 |
 | ܐܡܪ | ʾemar | to say | verb, Peal, root ʾ-m-r | 7 |
 | ܐܢ | ʾen | if | conjunction | 8 |
 | ܐܢܐ | ʾenā | I | pronoun | 1 |
+| ܐܢܗܪ | ʾanhar | to illuminate, enlighten | verb, Aphel, root n-h-r | 10 |
 | ܐܢܫܐ | ʾnāšā | person, human being; people | noun, m | 6 |
 | ܐܢܬ | ʾant | You (m) | pronoun | 1 |
 | ܐܢܬܘܢ | ʾantūn | You (m.pl) | pronoun | 1 |
@@ -46,7 +47,7 @@ All 420 words taught in Lessons 0–12, in Syriac alphabetical order. The last c
 | ܐܣܓܝ | ʾasgī | to multiply, increase | verb, Aphel, root s-g-y | 5 |
 | ܐܣܘܪܐ | ʾesūrā | bond, chain | noun, m, root ʾ-s-r | 7 |
 | ܐܣܛܪܛܝܘܛܐ | ʾesṭraṭyōṭā | soldier | noun, m | 9 |
-| ܐܣܛܪܢܓܠܐ | Estrangelā | "Rounded" script | noun, f | 0 |
+| ܐܣܛܪܢܓܠܐ | ʾEsṭrangelā | "Rounded" script | noun, f | 0 |
 | ܐܣܝ | ʾassī | to heal, cure | verb, Paael, root ʾ-s-y | 10 |
 | ܐܣܩ | ʾasseq | to bring up | verb, Aphel, root s-l-q | 5 |
 | ܐܣܪ | ʾesar | to bind, tie | verb, Peal, root ʾ-s-r | 9 |
@@ -83,14 +84,14 @@ All 420 words taught in Lessons 0–12, in Syriac alphabetical order. The last c
 | ܒܝܬܐ | baytā | house | noun, m | 4 |
 | ܒܢܐ | bnā | to build | verb, Peal, root b-n-y | 7 |
 | ܒܢܝܢܐ | benyānā | building, structure | noun, m, root b-n-y | 7 |
-| ܒܣܝܡܘܬܐ | bassīmūtā | kindness, sweetness | noun, f, Peal, root b-s-m | 2 |
+| ܒܣܝܡܘܬܐ | bassīmūtā | kindness, sweetness | noun, f, root b-s-m | 2 |
 | ܒܣܡܐ | besmā | incense, fragrance | noun, m, root b-s-m | 6 |
 | ܒܣܪܐ | besrā | flesh | noun, m | 1 |
 | ܒܥܐ | bʿā | to want, seek, ask | verb, Peal, root b-ʿ-y | 9 |
 | ܒܪ | bar | son | noun, m | 4 |
 | ܒܪܐ | brā | son | noun, m | 4 |
 | ܒܪܐ | brā | to create | verb, Peal, root b-r-y | 5 |
-| ܒܪܝܬܐ | brīttā | creation, creature | noun, f, root b-r-y | 5 |
+| ܒܪܝܬܐ | brītā | creation, creature | noun, f, root b-r-y | 5 |
 | ܒܪܟ | barrek | to bless | verb, Paael, root b-r-k | 6 |
 | ܒܪܢܫܐ | barnāšā | Human, son of man | noun, m | 1 |
 | ܒܪܬܐ | bartā | daughter | noun, f | 4 |
@@ -107,8 +108,8 @@ All 420 words taught in Lessons 0–12, in Syriac alphabetical order. The last c
 | ܓܠܝܘܬܐ | galyūtā | openness, manifestation | noun, f, root g-l-y | 3 |
 | ܓܠܝܢܐ | gelyānā | revelation, disclosure | noun, m, root g-l-y | 5 |
 | ܓܡܝܪܘܬܐ | gmīrūtā | completion, perfection | noun, f, root g-m-r | 2 |
-| ܓܢܒܘܬܐ | gannābūtā | theft, stealing | noun, f, Peal, root g-n-b | 3 |
-| ܓܢܒܪܐ | gabbārā | mighty, hero | adj, m, Peal | 4 |
+| ܓܢܒܘܬܐ | gannābūtā | theft, stealing | noun, f, root g-n-b | 3 |
+| ܓܢܒܪܐ | gabbārā | mighty, hero | adj, m | 4 |
 | ܓܪ | gar | to drag, pull | verb, Peal, root g-r-r | 9 |
 | ܓܪܒܐ | garbā | leprosy | noun, m, root g-r-b | 3 |
 | ܓܪܡܐ | garmā | bone | noun, m | 1 |
@@ -120,26 +121,26 @@ All 420 words taught in Lessons 0–12, in Syriac alphabetical order. The last c
 | ܕܒܝܩܘܬܐ | dbīqūtā | clinging, adherence | noun, f, root d-b-q | 2 |
 | ܕܒܩ | dbaq | to cling, cleave, adhere | verb, Peal, root d-b-q | 11 |
 | ܕܓܫ | dgaš | to pierce, stab | verb, Peal, root d-g-š | 11 |
-| ܕܕܐ | dādā | uncle, beloved | noun, m, Peal | 4 |
-| ܕܘܒܪܐ | dubbārā | way of life, conduct | noun, m, Paael, root d-b-r | 2 |
-| ܕܘܟܪܢܐ | dūkrānā | memory, remembrance | noun, m, Peal, root d-k-r | 2 |
+| ܕܕܐ | dādā | uncle, beloved | noun, m | 4 |
+| ܕܘܒܪܐ | dubbārā | way of life, conduct | noun, m, root d-b-r | 2 |
+| ܕܘܟܪܢܐ | dūkrānā | memory, remembrance | noun, m, root d-k-r | 2 |
 | ܕܘܟܬܐ | dūktā | place, spot, position | noun, f, root d-w-k | 12 |
-| ܕܘܩܐ | dūqā | aim, gaze, spectacle | noun, m, weak, root d-w-q | 7 |
+| ܕܘܩܐ | dūqā | aim, gaze, spectacle | noun, m, root d-w-q | 7 |
 | ܕܘܪܟܐ | dūrkā | treading, step | noun, m, root d-r-k | 3 |
 | ܕܚܠ | dḥel | to fear, be afraid | verb, Peal, root d-ḥ-l | 10 |
-| ܕܚܠܐ | deḥlā | fear, object of fear | noun, m, Peal, root d-ḥ-l | 8 |
+| ܕܚܠܐ | deḥlā | fear, object of fear | noun, m, root d-ḥ-l | 8 |
 | ܕܚܠܬܐ | deḥltā | fear, reverence | noun, f | 1 |
-| ܕܝܘܬܐ | dīyūtā | ink | noun, f | 0 |
+| ܕܝܘܬܐ | dyūtā | ink | noun, f | 0 |
 | ܕܝܢܐ | dīnā | judgment | noun, m | 1 |
 | ܕܝܫܐ | dayšā | trampling, treading | noun, m, root d-w-š | 7 |
 | ܕܟܐ | dkā | to be pure, clean | verb, Peal, root d-k-y | 10 |
 | ܕܟܝ | dakkī | to purify, cleanse | verb, Paael, root d-k-y | 6 |
 | ܕܠܐ | dlā | to draw up (water), rescue | verb, Peal, root d-l-y | 11 |
-| ܕܡܘܬܐ | dmūtā | likeness, image, form | noun, f, Peal, root d-m-y | 7 |
+| ܕܡܘܬܐ | dmūtā | likeness, image, form | noun, f, root d-m-y | 7 |
 | ܕܡܥܬܐ | demʿtā | tear, weeping | noun, f, root d-m-ʿ | 3 |
 | ܕܢ | dān | to judge | verb, Peal, root d-w-n | 8 |
-| ܕܪܓܐ | dargā | step, degree, stairway | noun, m, Peal, root d-r-g | 2 |
-| ܕܪܥܐ | drāʿā | arm | noun, m, Peal | 4 |
+| ܕܪܓܐ | dargā | step, degree, stairway | noun, m, root d-r-g | 2 |
+| ܕܪܥܐ | drāʿā | arm | noun, m | 4 |
 
 #### ܗ
 
@@ -196,7 +197,7 @@ All 420 words taught in Lessons 0–12, in Syriac alphabetical order. The last c
 | ܚܢܢ | ḥnan | We | pronoun | 1 |
 | ܚܣܪ | ḥsar | to lack, suffer loss | verb, Peal, root ḥ-s-r | 11 |
 | ܚܫܘܟܐ | ḥešūkā | darkness | noun, m, root ḥ-š-k | 12 |
-| ܚܬܢܐ | ḥatnā | bridegroom, son-in-law | noun, m, Peal | 4 |
+| ܚܬܢܐ | ḥatnā | bridegroom, son-in-law | noun, m | 4 |
 
 #### ܛ
 
@@ -214,14 +215,14 @@ All 420 words taught in Lessons 0–12, in Syriac alphabetical order. The last c
 | Syriac | Transliteration | English | Grammar | L. |
 | :--- | :--- | :--- | :--- | :--- |
 | ܝܕܥ | ʾīdaʿ | to know | verb, Peal, root y-d-ʿ | 7 |
-| ܝܕܥܐ | yadʿā | acquaintance, knowledge | noun, m, Peal, root y-d-ʿ | 8 |
+| ܝܕܥܐ | yadʿā | acquaintance, knowledge | noun, m, root y-d-ʿ | 8 |
 | ܝܕܥܬܐ | ʾīdaʿtā | knowledge | noun, f, root y-d-ʿ | 2 |
 | ܝܗܒ | ya(h)b | to give | verb, Peal, root y-h-b | 7 |
 | ܝܘܚܢܢ | Yūḥannan | John | noun, m | 0 |
 | ܝܘܠܦܢܐ | yūlpānā | teaching, doctrine | noun, m, root y-l-p | 5 |
 | ܝܘܡܐ | yawmā | day | noun, m, root y-w-m | 8 |
-| ܝܙܦܬܐ | ʾīzaptā | loan, borrowing | noun, f, noun, root y-z-p | 7 |
-| ܝܚܝܕܝܐ | ʾīḥīdāyā | only-begotten, solitary | adj, m, Peal | 4 |
+| ܝܙܦܬܐ | ʾīzaptā | loan, borrowing | noun, f, root y-z-p | 7 |
+| ܝܚܝܕܝܐ | ʾīḥīdāyā | only-begotten, solitary | adj, m | 4 |
 | ܝܠܕ | ʾīled | to give birth | verb, Peal, root y-l-d | 3 |
 | ܝܠܠܬܐ | yīlaltā | lamenting, wailing | noun, f, root y-l-l | 7 |
 | ܝܬܒ | ʾīteb | to sit, dwell | verb, Peal, root y-t-b | 8 |
@@ -230,7 +231,7 @@ All 420 words taught in Lessons 0–12, in Syriac alphabetical order. The last c
 
 | Syriac | Transliteration | English | Grammar | L. |
 | :--- | :--- | :--- | :--- | :--- |
-| ܟܐܢܐ | kēnā | just, righteous | adj, m, Peal | 4 |
+| ܟܐܢܐ | kēnā | just, righteous | adj, m | 4 |
 | ܟܐܢܘܬܐ | kēnūtā | righteousness, justice | noun, f, root k-w-n | 5 |
 | ܟܐܦܐ | kēpā | stone, rock | noun, f | 1 |
 | ܟܒܪ | kbar | perhaps, already | adv, root k-b-r | 8 |
@@ -242,13 +243,13 @@ All 420 words taught in Lessons 0–12, in Syriac alphabetical order. The last c
 | ܟܠܐ | klā | to withhold, forbid, hinder | verb, Peal, root k-l-y | 11 |
 | ܟܠܒܐ | kalbā | dog | noun, m | 8 |
 | ܟܠܠ | kallel | to crown | verb, Paael, root k-l-l | 10 |
-| ܟܠܬܐ | kalltā | bride, daughter-in-law | noun, f, Peal | 4 |
+| ܟܠܬܐ | kaltā | bride, daughter-in-law | noun, f | 4 |
 | ܟܢܘܫܬܐ | knūštā | synagogue, assembly | noun, f, root k-n-š | 6 |
 | ܟܢܫ | knaš | to gather, assemble | verb, Peal, root k-n-š | 10 |
 | ܟܢܫܐ | kenšā | crowd, gathering | noun, m, root k-n-š | 9 |
 | ܟܣܐ | kāsā | cup, chalice | noun, m, root k-w-s | 6 |
 | ܟܣܝ | kassī | to cover, conceal | verb, Paael, root k-s-y | 11 |
-| ܟܦܪܐ | kaprā | village, hamlet | noun, m, noun, root k-p-r | 2 |
+| ܟܦܪܐ | kaprā | village, hamlet | noun, m, root k-p-r | 2 |
 | ܟܪܛܝܣܐ | karṭīsā | parchment, document | noun, m | 0 |
 | ܟܬܒܐ | ktābā | book, scripture | noun, m, root k-t-b | 5 |
 
@@ -258,10 +259,10 @@ All 420 words taught in Lessons 0–12, in Syriac alphabetical order. The last c
 | :--- | :--- | :--- | :--- | :--- |
 | ܠܐ | lā | not | particle | 3 |
 | ܠܒܐ | lebbā | heart | noun, m, root l-b-b | 6 |
-| ܠܒܘܫܐ | lbūšā | garment, clothing | noun, m, Peal, root l-b-š | 2 |
+| ܠܒܘܫܐ | lbūšā | garment, clothing | noun, m, root l-b-š | 2 |
 | ܠܒܟܬܐ | lbaktā | capture, grasping | noun, f, root l-b-k | 2 |
 | ܠܚܡܐ | laḥmā | bread, food | noun, m, root l-ḥ-m | 6 |
-| ܠܛ | laṭ | to curse | verb, Peal, root l-w-ṭ | 6 |
+| ܠܛ | lāṭ | to curse | verb, Peal, root l-w-ṭ | 6 |
 | ܠܫܢܐ | leššānā | tongue, language | noun, m | 1 |
 
 #### ܡ
@@ -271,10 +272,10 @@ All 420 words taught in Lessons 0–12, in Syriac alphabetical order. The last c
 | ܡܐ | mā | what | pronoun | 4 |
 | ܡܐܬܝܬܐ | mētītā | coming, arrival | noun, f, root ʾ-t-y | 7 |
 | ܡܒܪܟ | mbarrek | blessing (participle) | verb, m, Paael, root b-r-k | 6 |
-| ܡܓܠܬܐ | megaltā | scroll | noun, f | 0 |
+| ܡܓܠܬܐ | mgaltā | scroll | noun, f | 0 |
 | ܡܕܒܚܐ | madbḥā | altar | noun, m, root d-b-ḥ | 6 |
 | ܡܕܒܪܐ | madbrā | wilderness, desert | noun, m, root d-b-r | 5 |
-| ܡܕܒܪܢܐ | mdabbrānā | leader, governor | noun, m, Paael, root d-b-r | 3 |
+| ܡܕܒܪܢܐ | mdabbrānā | leader, governor | noun, m, root d-b-r | 3 |
 | ܡܕܝܢܬܐ | mdīttā | city | noun, f | 1 |
 | ܡܕܡ | meddem | thing, something | noun | 5 |
 | ܡܕܥܐ | maddʿā | mind, knowledge | noun, m, root y-d-ʿ | 10 |
@@ -297,7 +298,7 @@ All 420 words taught in Lessons 0–12, in Syriac alphabetical order. The last c
 | ܡܠܬܐ | meltā | word, Logos | noun, f | 1 |
 | ܡܡܠܠܐ | mamllā | speech, discourse | noun, m, root m-l-l | 3 |
 | ܡܢܐ | mānā | What? | interrogative | 4 |
-| ܡܣܟܢܐ | meskēnā | poor, humble | adj, m, Peal | 4 |
+| ܡܣܟܢܐ | meskēnā | poor, humble | adj, m | 4 |
 | ܡܣܟܢܘܬܐ | meskēnūtā | poverty, want | noun, f, root m-s-k-n | 2 |
 | ܡܣܩܢܐ | masqānā | ascent, rising | noun, m, root s-l-q | 3 |
 | ܡܣܩܬܐ | masqtā | ascent, exaltation | noun, f, root s-l-q | 7 |
@@ -305,11 +306,11 @@ All 420 words taught in Lessons 0–12, in Syriac alphabetical order. The last c
 | ܡܥܨܪܬܐ | maʿṣartā | winepress | noun, f, root ʿ-ṣ-r | 7 |
 | ܡܥܪܬܐ | mʿarrtā | cave, den | noun, f, root ʿ-r-r | 7 |
 | ܡܦܩܢܐ | mappqānā | going out, exit | noun, m, root n-p-q | 3 |
-| ܡܦܫܩܢܐ | mpaššqānā | interpreter, commentator | noun, m, Paael, root p-š-q | 6 |
+| ܡܦܫܩܢܐ | mpaššqānā | interpreter, commentator | noun, m, root p-š-q | 6 |
 | ܡܨܐ | mṣā | to be able, can | verb, Peal, root m-ṣ-y | 9 |
 | ܡܪܚܡܢܘܬܐ | mraḥmānūtā | mercy, compassion, alms | noun, f, root r-ḥ-m | 11 |
 | ܡܪܝܐ | māryā | the Lord | noun, m | 5 |
-| ܡܫܘܚܬܐ | mšūḥtā | measure, standard | noun, f, noun, root m-š-ḥ | 2 |
+| ܡܫܘܚܬܐ | mšūḥtā | measure, standard | noun, f, root m-š-ḥ | 2 |
 | ܡܫܚ | mšaḥ | to anoint | verb, Peal, root m-š-ḥ | 6 |
 | ܡܫܚܐ | mešḥā | oil, ointment | noun, m | 1 |
 
@@ -321,14 +322,13 @@ All 420 words taught in Lessons 0–12, in Syriac alphabetical order. The last c
 | ܢܒܝܘܬܐ | nbīyūtā | prophecy | noun, f, root n-b-y | 5 |
 | ܢܓܕ | ngad | to draw, pull, scourge | verb, Peal, root n-g-d | 11 |
 | ܢܗܪ | nhar | to shine, give light | verb, Peal, root n-h-r | 10 |
-| ܢܗܪ | nahhar | to illuminate, enlighten | verb, Paael, root n-h-r | 10 |
 | ܢܗܪܐ | nahrā | river | noun, m | 1 |
 | ܢܘܗܪܐ | nūhrā | light | noun, m | 0 |
 | ܢܘܢܐ | nūnā | fish | noun, m | 1 |
 | ܢܘܩܝܐ | nuqqāyā | libation, drink-offering | noun, m, root n-q-y | 11 |
 | ܢܘܪܐ | nūrā | fire | noun, f, root n-w-r | 9 |
 | ܢܚܡ | naḥḥem | to raise (the dead), revive | verb, Paael, root n-ḥ-m | 11 |
-| ܢܛܘܪܐ | nāṭōrā | watchman, guard | noun, m, Peal, root n-ṭ-r | 11 |
+| ܢܛܘܪܐ | nāṭōrā | watchman, guard | noun, m, root n-ṭ-r | 11 |
 | ܢܛܘܪܘܬܐ | nāṭōrūtā | watching, guardianship | noun, f, root n-ṭ-r | 3 |
 | ܢܛܘܪܬܐ | nṭūrtā | watching, custody | noun, f, root n-ṭ-r | 2 |
 | ܢܛܪ | nṭar | to keep, guard | verb, Peal, root n-ṭ-r | 3 |
@@ -343,10 +343,10 @@ All 420 words taught in Lessons 0–12, in Syriac alphabetical order. The last c
 
 | Syriac | Transliteration | English | Grammar | L. |
 | :--- | :--- | :--- | :--- | :--- |
-| ܣܒܥܘܬܐ | sabʿūtā | satiety, fullness | noun, f, Peal, root s-b-ʿ | 3 |
+| ܣܒܥܘܬܐ | sabʿūtā | satiety, fullness | noun, f, root s-b-ʿ | 3 |
 | ܣܒܪܐ | sabrā | hope | noun, m | 1 |
 | ܣܓܕ | sgad | to bow down, worship | verb, Peal, root s-g-d | 6 |
-| ܣܓܕܬܐ | segdtā | worship, adoration | noun, f, Peal, root s-g-d | 6 |
+| ܣܓܕܬܐ | segdtā | worship, adoration | noun, f, root s-g-d | 6 |
 | ܣܗܕ | sehed | to testify, witness | verb, Peal, root s-h-d | 8 |
 | ܣܗܕܐ | sāhdā | witness, martyr | noun, m | 1 |
 | ܣܗܕܘܬܐ | sāhdūtā | testimony, witness | noun, f, root s-h-d | 7 |
@@ -357,7 +357,7 @@ All 420 words taught in Lessons 0–12, in Syriac alphabetical order. The last c
 | ܣܡ | sām | to put, place | verb, Peal, root s-y-m | 7 |
 | ܣܡܟ | smak | to support, uphold, recline | verb, Peal, root s-m-k | 11 |
 | ܣܦܪܐ | sāprā | scribe, writer | noun, m | 0 |
-| ܣܦܬܐ | septā | lip, shore | noun, f, Peal | 4 |
+| ܣܦܬܐ | septā | lip, shore | noun, f | 4 |
 
 #### ܥ
 
@@ -366,28 +366,28 @@ All 420 words taught in Lessons 0–12, in Syriac alphabetical order. The last c
 | ܥܒܕ | ʿbad | to do, make | verb, Peal, root ʿ-b-d | 2 |
 | ܥܒܕܐ | ʿabdā | servant, slave | noun, m, root ʿ-b-d | 5 |
 | ܥܕܡܐ | ʿdammā | until, as far as | preposition | 8 |
-| ܥܘܕܪܢܐ | ʿūdrānā | help, aid | noun, m, noun, root ʿ-d-r | 7 |
+| ܥܘܕܪܢܐ | ʿūdrānā | help, aid | noun, m, root ʿ-d-r | 7 |
 | ܥܘܫܢܐ | ʿūšnā | strength, might | noun, m, root ʿ-š-n | 2 |
-| ܥܛܡܐ | ʿaṭmā | thigh, side | noun, f, Peal | 4 |
+| ܥܛܡܐ | ʿaṭmā | thigh, side | noun, f | 4 |
 | ܥܝܢܐ | ʿaynā | eye | noun, f | 1 |
 | ܥܠ | ʿal | to enter | verb, Peal, root ʿ-w-l | 4 |
 | ܥܠܡܐ | ʿālmā | world, eternity | noun, m, root ʿ-l-m | 7 |
 | ܥܡܐ | ʿammā | people, nation | noun, m, root ʿ-m-m | 5 |
 | ܥܡܕ | ʿmad | to dip, be baptized | verb, Peal, root ʿ-m-d | 10 |
-| ܥܡܘܕܐ | ʿammūdā | pillar, column | noun, m, noun, root ʿ-m-d | 3 |
-| ܥܡܝܩܐ | ʿammīqā | deep, profound | adj, m, Peal | 4 |
+| ܥܡܘܕܐ | ʿammūdā | pillar, column | noun, m, root ʿ-m-d | 3 |
+| ܥܡܝܩܐ | ʿammīqā | deep, profound | adj, m | 4 |
 | ܥܡܪ | ʿmar | to dwell, inhabit | verb, Peal, root ʿ-m-r | 11 |
-| ܥܡܬܐ | ʿammtā | paternal aunt | noun, f, Peal | 4 |
+| ܥܡܬܐ | ʿammtā | paternal aunt | noun, f | 4 |
 | ܥܣܒܐ | ʿesbā | grass, herb | noun, m, root ʿ-s-b | 10 |
 | ܥܣܪܐ | ʿesrā | ten | num, m | 12 |
 | ܥܩܪ | ʿqar | to uproot, tear down | verb, Peal, root ʿ-q-r | 3 |
 | ܥܩܬܐ | ʿāqtā | distress, anguish | noun, f, root ʿ-w-q | 8 |
 | ܥܪܒܐ | ʿerbā | sheep | noun, m | 8 |
-| ܥܪܘܩܐ | ʿārōqā | fugitive | noun, m, Peal, root ʿ-r-q | 3 |
+| ܥܪܘܩܐ | ʿārōqā | fugitive | noun, m, root ʿ-r-q | 3 |
 | ܥܪܛܠܝܘܬܐ | ʿarṭellāyūtā | nakedness, exposure | noun, f, root ʿ-r-ṭ-l | 2 |
 | ܥܪܩ | ʿraq | to flee | verb, Peal, root ʿ-r-q | 3 |
 | ܥܫܢ | ʿšan | to grow strong, prevail | verb, Peal, root ʿ-š-n | 11 |
-| ܥܬܝܪܐ | ʿattīrā | rich, wealthy | adj, m, Peal | 4 |
+| ܥܬܝܪܐ | ʿattīrā | rich, wealthy | adj, m | 4 |
 
 #### ܦ
 
@@ -396,21 +396,21 @@ All 420 words taught in Lessons 0–12, in Syriac alphabetical order. The last c
 | ܦܐܪܐ | pīrā | fruit | noun, m | 8 |
 | ܦܓܥܐ | pegʿā | encounter, meeting | noun, m, root p-g-ʿ | 2 |
 | ܦܕܥ | pdaʿ | to wound, crush | verb, Peal, root p-d-ʿ | 11 |
-| ܦܘܠܚܢܐ | pūlḥānā | labor, service | noun, m, Peal, root p-l-ḥ | 2 |
+| ܦܘܠܚܢܐ | pūlḥānā | labor, service | noun, m, root p-l-ḥ | 2 |
 | ܦܘܡܐ | pūmā | mouth | noun, m | 1 |
 | ܦܘܢܝܐ | punnāyā | answer, return, restoration | noun, m, root p-n-y | 11 |
 | ܦܘܩܕܢܐ | pūqdānā | commandment, decree | noun, m, root p-q-d | 6 |
 | ܦܘܪܩܢܐ | pūrqānā | redemption, salvation | noun, m, root p-r-q | 5 |
 | ܦܠܓ | palleg | to divide, distribute | verb, Paael, root p-l-g | 6 |
-| ܦܠܓܘܬܐ | palgūtā | division, half | noun, f, Peal, root p-l-g | 2 |
-| ܦܠܚܘܬܐ | pālḥūtā | service, husbandry | noun, f, Peal, root p-l-ḥ | 3 |
+| ܦܠܓܘܬܐ | palgūtā | division, half | noun, f, root p-l-g | 2 |
+| ܦܠܚܘܬܐ | pālḥūtā | service, husbandry | noun, f, root p-l-ḥ | 3 |
 | ܦܣܩ | psaq | to cut off, decide, decree | verb, Peal, root p-s-q | 11 |
 | ܦܩܕ | pqad | to command, order | verb, Peal, root p-q-d | 9 |
 | ܦܪܚܬܐ | pāraḥtā | bird | noun, f, root p-r-ḥ | 8 |
 | ܦܪܨܘܦܐ | parṣōpā | face, person | noun, m | 6 |
 | ܦܪܩ | praq | to save, redeem | verb, Peal, root p-r-q | 10 |
 | ܦܪܫ | praš | to separate, distinguish | verb, Peal, root p-r-š | 10 |
-| ܦܬܚܐ | petḥā | opening, door | noun, m, Peal, root p-t-ḥ | 2 |
+| ܦܬܚܐ | petḥā | opening, door | noun, m, root p-t-ḥ | 2 |
 
 #### ܨ
 
@@ -437,7 +437,7 @@ All 420 words taught in Lessons 0–12, in Syriac alphabetical order. The last c
 | ܩܕܫ | qaddeš | to sanctify | verb, Paael, root q-d-š | 5 |
 | ܩܘܒܠܐ | qubbālā | reception, thanksgiving | noun, m, root q-b-l | 11 |
 | ܩܘܕܫܐ | qūdšā | holiness, sanctuary | noun, m, root q-d-š | 6 |
-| ܩܘܡܐ | qūmā | stature, standing | noun, m, Hollow, root q-w-m | 7 |
+| ܩܘܡܐ | qūmā | stature, standing | noun, m, root q-w-m | 7 |
 | ܩܘܪܐ | qūrā | cold | noun, m, root q-r-r | 7 |
 | ܩܘܪܒܐ | qūrbā | nearness, vicinity | noun, m, root q-r-b | 3 |
 | ܩܘܪܒܢܐ | qūrbānā | offering, sacrifice | noun, m, root q-r-b | 6 |
@@ -446,8 +446,8 @@ All 420 words taught in Lessons 0–12, in Syriac alphabetical order. The last c
 | ܩܝܡܐ | qyāmā | covenant | noun, m | 1 |
 | ܩܝܣܐ | qaysā | wood, tree | noun, m | 1 |
 | ܩܠܐ | qālā | voice, sound | noun, m | 4 |
-| ܩܠܝܠܐ | qallīlā | swift, light, little | adj, m, Peal | 4 |
-| ܩܠܦܬܐ | qlāptā | bark, scale, shell | noun, f, noun, root q-l-p | 2 |
+| ܩܠܝܠܐ | qallīlā | swift, light, little | adj, m | 4 |
+| ܩܠܦܬܐ | qlāptā | bark, scale, shell | noun, f, root q-l-p | 2 |
 | ܩܡ | qām | to rise, stand | verb, Peal, root q-w-m | 3 |
 | ܩܢܝܐ | qanyā | reed, pen | noun, m | 0 |
 | ܩܪܐ | qrā | to call, read | verb, Peal, root q-r-y | 7 |
@@ -461,7 +461,7 @@ All 420 words taught in Lessons 0–12, in Syriac alphabetical order. The last c
 | :--- | :--- | :--- | :--- | :--- |
 | ܪܐܙܐ | rāzā | mystery, secret | noun, m | 5 |
 | ܪܒܐ | rabbā | Great, large | adj, m | 1 |
-| ܪܒܘܬܐ | rabbūtā | greatness, grandeur | noun, f, Peal, root r-b-b | 2 |
+| ܪܒܘܬܐ | rabbūtā | greatness, grandeur | noun, f, root r-b-b | 2 |
 | ܪܓܠܐ | reglā | foot | noun, f | 1 |
 | ܪܓܡܐ | rgāmā | stoning | noun, m, root r-g-m | 3 |
 | ܪܕܘܦܝܐ | rdūpyā | persecution | noun, m, root r-d-p | 3 |
@@ -497,14 +497,14 @@ All 420 words taught in Lessons 0–12, in Syriac alphabetical order. The last c
 | ܫܠܝܐ | šelyā | quiet, stillness | noun, m, root š-l-y | 7 |
 | ܫܠܝܛܐ | šallīṭā | ruler, official | noun, m, root š-l-ṭ | 3 |
 | ܫܠܡܐ | šlāmā | peace, greeting | noun, m | 1 |
-| ܫܠܡܘܬܐ | šalmūtā | completeness, agreement | noun, f, Peal, root š-l-m | 2 |
+| ܫܠܡܘܬܐ | šalmūtā | completeness, agreement | noun, f, root š-l-m | 2 |
 | ܫܡ̈ܝܐ | šmayyā | heaven, sky | noun, m | 12 |
 | ܫܡܥ | šmaʿ | to hear | verb, Peal, root š-m-ʿ | 2 |
 | ܫܡܫ | šammeš | to minister, serve | verb, Paael, root š-m-š | 6 |
 | ܫܡܫܐ | šemšā | sun | noun, m | 1 |
 | ܫܢܐ | šnā | to change, depart | verb, Peal, root š-n-y | 11 |
-| ܫܦܥܐ | šepʿā | abundance, overflow | noun, m, Peal, root š-p-ʿ | 2 |
-| ܫܩܐ | šāqā | leg, shin, calf | noun, f, Peal | 4 |
+| ܫܦܥܐ | šepʿā | abundance, overflow | noun, m, root š-p-ʿ | 2 |
+| ܫܩܐ | šāqā | leg, shin, calf | noun, f | 4 |
 | ܫܩܠ | šqal | to take, lift, carry | verb, Peal, root š-q-l | 11 |
 | ܫܪܐ | šrā | to loosen, release | verb, Peal, root š-r-y | 3 |
 | ܫܪܝ | šarrī | to begin | verb, Paael, root š-r-y | 9 |
@@ -522,7 +522,7 @@ All 420 words taught in Lessons 0–12, in Syriac alphabetical order. The last c
 | ܬܘܟܠܢܐ | tūklānā | trust, confidence | noun, m, root t-k-l | 8 |
 | ܬܘܪܐ | tawrā | bull, ox | noun, m | 1 |
 | ܬܘܪܓܡܐ | tūrgāmā | translation, interpretation, homily | noun, m, root t-r-g-m | 12 |
-| ܬܠܓܐ | talgā | snow | noun, m, Peal | 4 |
+| ܬܠܓܐ | talgā | snow | noun, m | 4 |
 | ܬܠܝܬܝܐ | tlītāyā | third | adj, m, root t-l-t | 12 |
 | ܬܠܡܝܕܐ | talmīdā | disciple, student | noun, m, root t-l-m-d | 2 |
 | ܬܪܝܢܐ | trayyānā | second | adj, m, root t-r-y | 12 |

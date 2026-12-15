@@ -368,7 +368,7 @@ The following 28 words supplement this lesson's vocabulary. Most are nouns deriv
 | ܥܘܕܪܢܐ | ʿūdrānā | m. noun | help, aid | from root ʿ-d-r |
 | ܝܙܦܬܐ | ʾīzaptā | f. noun | loan, borrowing | from root y-z-p (cf. *yazpā* "borrower") |
 | ܡܘܗܒܬܐ | mawhabtā | f. noun | gift, offering | from I-Yodh root y-h-b |
-| ܡܐܬܝܬܐ | meʾtītā | f. noun | coming, arrival | from weak root ʾ-t-y |
+| ܡܐܬܝܬܐ | mētītā | f. noun | coming, arrival | from weak root ʾ-t-y |
 | ܗܘܝܐ | hwāyā | m. noun | being, genesis, existence | verbal noun from h-w-y (f.sg. ptcp. is *hāwyā*) |
 | ܥܠܡܐ | ʿālmā | m. noun | world, eternity | from root ʿ-l-m |
 | ܕܘܩܐ | dūqā | m. noun | aim, gaze, spectacle | from hollow root d-w-q |

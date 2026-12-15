@@ -92,7 +92,7 @@ In the Peal, the prefix has an *e* vowel in standard pronunciation, and the them
 | **3 m.pl.** | ܢܩܛܠܘܢ | neqṭlūn | they (m.pl.) will kill| n- | -ūn |
 | **3 f.pl.** | ܢܩܛ̈ܠܢ | neqṭlān | they (f.pl.) will kill| n- | -ān |
 | **2 m.pl.** | ܬܩܛܠܘܢ | teqṭlūn | you (m.pl.) will kill| t- | -ūn |
-| **2 f.pl.** | ܬܩܛܠܢ | teqṭlān | you (f.pl.) will kill| t- | -ān |
+| **2 f.pl.** | ܬܩܛ̈ܠܢ | teqṭlān | you (f.pl.) will kill| t- | -ān |
 | **1 c.pl.** | ܢܩܛܘܠ | neqṭūl (neqṭol) | we will kill | n- | (none) |
 
 *Warning: The forms for "He will kill" (*neqṭūl*) and "We will kill" (*neqṭūl*) are identical in spelling and pronunciation! Likewise, "She will kill" (*teqṭūl*) and "You (m.sg.) will kill" (*teqṭūl*) are identical. Context almost always makes the subject clear.*
@@ -141,7 +141,7 @@ Observe how the purpose clause flows in translation:
 | Primary Action (Past/Present) | Subjunctive Clause (d- + Imperfect) | Translation |
 | :--- | :--- | :--- |
 | ʾEtā malkā (The king came) | d-neqṭūl leh (that he might kill him) | The king came in order to kill him. |
-| Yūḥannan ʿābed nūhrā (Yukhannan makes light) | d-neḥzūn ʿammā (that the people might see) | Yukhannan makes light so that the people will see. |
+| Yūḥannan ʿābed nūhrā (Yukhannan makes light) | d-neḥzōn ʿammā (that the people might see) | Yukhannan makes light so that the people will see. |
 
 ---
 
@@ -226,7 +226,7 @@ Identify the person, gender, and number of the following Imperfect verbs.
 
 1. ܢܟܬܘܒ (nektūb)
 2. ܬܫܒܩܘܢ (tešbqūn)
-3. ܢܥܒܕܢ (neʿbdān)
+3. ܢܥܒ̈ܕܢ (neʿbdān)
 4. ܐܚܙܐ (ʾeḥzē — root ḥ-z-y)
 
 **Exercise 2: Conjugation Drill**
@@ -327,9 +327,9 @@ Re-read Section 7 and answer:
 | **2 f.sg.** | ܬܩܛܠܝܢ | teqṭlīn (you [f.sg.] will kill) |
 | **1 c.sg.** | ܐܩܛܘܠ | ʾeqṭūl (I will kill) |
 | **3 m.pl.** | ܢܩܛܠܘܢ | neqṭlūn (they [m.] will kill)|
-| **3 f.pl.** | ܢܩܛܠܢ | neqṭlān (they [f.] will kill)|
+| **3 f.pl.** | ܢܩܛ̈ܠܢ | neqṭlān (they [f.] will kill)|
 | **2 m.pl.** | ܬܩܛܠܘܢ | teqṭlūn (you [m.pl.] will kill)|
-| **2 f.pl.** | ܬܩܛܠܢ | teqṭlān (you [f.pl.] will kill)|
+| **2 f.pl.** | ܬܩܛ̈ܠܢ | teqṭlān (you [f.pl.] will kill)|
 | **1 c.pl.** | ܢܩܛܘܠ | neqṭūl (we will kill) |
 
 **SYNTAX OF PURPOSE**

@@ -121,7 +121,7 @@ Semitic numbers from 3 to 10 famously exhibit "gender polarity"—masculine noun
 | ܐܢ | ʾen | conj. | if | Introduces condition |
 | ܚܫܘܟܐ | ḥešūkā | m. | darkness | Antonym of *nūhrā* (light) |
 | ܫܠܚ | šlaḥ (Peal) | verb | to strip off / send | Used for stripping off garments or sin |
-| ܫܡܝܐ | šmayyā | m.pl. | heaven, sky | Plural in form, like *mayyā* |
+| ܫܡ̈ܝܐ | šmayyā | m.pl. | heaven, sky | Plural in form, like *mayyā* |
 
 ---
 
@@ -264,8 +264,8 @@ Re-read Section 7 and answer:
 
 **Exercise 4: Production Drill**
 
-1. Meltā hādē ṭābā hī men meltā hāy.
-2. ʾEn tešmʿūn qālā, tēḥūn / teḥyūn.
+1. Meltā hādē ṭābā hī men meltā hāy. (*ṭābā* = f.sg. absolute predicate)
+2. ʾEn tešmʿūn qālā, tīḥūn (or East Syriac *tēḥūn*).
 3. Tlātā gabrīn npaq(w) men malkūtā.
 4. ʾAlāhā praq l-ʿālmā hānā bīšā.
 

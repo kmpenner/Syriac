@@ -70,7 +70,7 @@ In speech, then, the first three forms sound the same; the spelling shows whom y
 | 2 m.sg. | ܟܬܘܒ | *ktūb* (*ktob*) | Write! (to one man) |
 | 2 f.sg. | ܟܬܘܒܝ | *ktūb(y)* | Write! (to one woman) |
 | 2 m.pl. | ܟܬܘܒܘ | *ktūb(w)* | Write! (to a group of men) |
-| 2 f.pl. | ܟܬܘܒܝܢ | *ktūbēn* | Write! (to a group of women) |
+| 2 f.pl. | ܟܬܘܒ̈ܝܢ | *ktūbēn* | Write! (to a group of women) |
 
 **Root *š-m-ʿ* ܫܡܥ (hear — *a*-vowel class)**
 
@@ -79,7 +79,7 @@ In speech, then, the first three forms sound the same; the spelling shows whom y
 | 2 m.sg. | ܫܡܥ | *šmaʿ* | Hear! (to one man) |
 | 2 f.sg. | ܫܡܥܝ | *šmaʿ(y)* | Hear! (to one woman) |
 | 2 m.pl. | ܫܡܥܘ | *šmaʿ(w)* | Hear! (to a group of men) |
-| 2 f.pl. | ܫܡܥܝܢ | *šmaʿēn* | Hear! (to a group of women) |
+| 2 f.pl. | ܫܡܥ̈ܝܢ | *šmaʿēn* | Hear! (to a group of women) |
 
 **2.4 Derived Stems: Paael and Aphel Imperatives**
 
@@ -197,7 +197,7 @@ This vocabulary set is essential for the narrative of Lesson 9. Learn both the v
 | *ʿ-r-q* | ܥܪܩ | *ʿraq* / *neʿrūq* | flee, escape |
 | *r-d-p* | ܪܕܦ | *rdap* / *nerdūp* | pursue, chase, persecute |
 | *q-ṭ-l* | ܩܛܠ | *qṭal* / *neqṭūl* (*neqṭol*) | kill, slay |
-| *p-ṣ-ʿ* | ܦܨܥ | *pṣaʿ* / *nepṣaʿ* | wound, bruise |
+| *ṣ-l-p* | ܨܠܦ | *ṣlap* / *neṣlūp* | wound, split |
 | *z-ʿ-q* | ܙܥܩ | *zʿaq* / *nezʿaq* | cry out, shout |
 | *p-q-d* | ܦܩܕ | *pqad* / *nepqūd* (*nepqod*) | command, order |
 | *k-n-š* | ܟܢܫ | *knaš* / *neknūš* | gather, assemble |
@@ -208,7 +208,7 @@ This vocabulary set is essential for the narrative of Lesson 9. Learn both the v
 | *ʾattūnā* | ܐܬܘܢܐ | *ʾattūnā* | furnace, oven |
 | *šīšaltā* | ܫܫܠܬܐ | *šīšaltā* | chain (also spelled ܫܠܫܠܬܐ *šalšaltā*) |
 | *gubbā* | ܓܘܒܐ | *gubbā* | pit, cistern; den (as in lions' den) |
-| *bēt ʾasīrē* | ܒܝܬ ܐܣܝܪܐ | *bēt ʾasīrē* | prison (lit. "house of the bound ones") |
+| *bēt ʾasīrē* | ܒܝܬ ܐܣܝܪ̈ܐ | *bēt ʾasīrē* | prison (lit. "house of the bound ones") |
 | *kenšā* | ܟܢܫܐ | *kenšā* | crowd, gathering, assembly |
 | *qālā* | ܩܠܐ | *qālā* | voice, sound |
 | *rūgzā* | ܪܘܓܙܐ | *rūgzā* | anger, wrath |
@@ -361,7 +361,7 @@ Form the infinitive of each verb. Use the pattern: Peal = *meCCaC*; Paael = *mCa
 2. *qabbel* (receive, Paael)
 3. *šaddar* (send, Paael)
 4. *ḥzā* (see, Peal)
-5. *ʿal* (enter, Peal) and *ʾaʿʿel* (bring in, Aphel)
+5. *ʿal* (enter, Peal) and *ʾaʿel* (bring in, Aphel)
 6. *ʾīteb* (sit, Peal) and *ʾawteb* (seat, Aphel)
 7. *rḥem* (love, have mercy, Peal) and *raḥḥem* (have mercy, Paael)
 8. *sgad* (worship, Peal)
@@ -413,9 +413,9 @@ Re-read the story in Section 7 and answer the following questions in English.
 
 **Exercise 1: Imperative Paradigm**
 
-- ***ʾ-z-l* (go):** m.sg. *zel* ܙܠ | f.sg. *zel(y)* ܙܠܝ | m.pl. *zel(w)* ܙܠܘ | f.pl. *zelēn* ܙܠܝܢ (irregular: the Alaph of the root is dropped)
-- ***ʿ-b-d* (do):** m.sg. *ʿbed* ܥܒܕ | f.sg. *ʿbed(y)* ܥܒܕܝ | m.pl. *ʿbed(w)* ܥܒܕܘ | f.pl. *ʿbedēn* ܥܒܕܝܢ
-- ***q-r-y* (read/call):** m.sg. *qrī* ܩܪܝ | f.sg. *qrāy* ܩܪܝ | m.pl. *qraw* ܩܪܘ | f.pl. *qrāyēn* ܩܪܝܢ
+- ***ʾ-z-l* (go):** m.sg. *zel* ܙܠ | f.sg. *zel(y)* ܙܠܝ | m.pl. *zel(w)* ܙܠܘ | f.pl. *zelēn* ܙܠ̈ܝܢ (irregular: the Alaph of the root is dropped)
+- ***ʿ-b-d* (do):** m.sg. *ʿbed* ܥܒܕ | f.sg. *ʿbed(y)* ܥܒܕܝ | m.pl. *ʿbed(w)* ܥܒܕܘ | f.pl. *ʿbedēn* ܥܒܕ̈ܝܢ
+- ***q-r-y* (read/call):** m.sg. *qrī* ܩܪܝ | f.sg. *qrāy* ܩܪܝ | m.pl. *qraw* ܩܪܘ | f.pl. *qrāyēn* ܩܪ̈ܝܝܢ (or shorter *qrāyn* ܩܪ̈ܝܢ)
 
 **Exercise 2: Infinitive Formation**
 
@@ -423,7 +423,7 @@ Re-read the story in Section 7 and answer the following questions in English.
 2. ***qabbel*:** Paael **mqabbālū** ܡܩܒܠܘ
 3. ***šaddar*:** Paael **mšaddārū** ܡܫܕܪܘ
 4. ***ḥzā*:** Peal **meḥzā** ܡܚܙܐ
-5. ***ʿal* / *ʾaʿʿel*:** Peal **meʿʿal** ܡܥܠ; Aphel **maʿʿālū** ܡܥܠܘ
+5. ***ʿal* / *ʾaʿel*:** Peal **meʿal** ܡܥܠ; Aphel **maʿālū** ܡܥܠܘ
 6. ***ʾīteb* / *ʾawteb*:** Peal **mettab** ܡܬܒ; Aphel **mawtābū** ܡܘܬܒܘ
 7. ***rḥem* / *raḥḥem*:** Peal **merḥam** ܡܪܚܡ; Paael **mraḥḥāmū** ܡܪܚܡܘ
 8. ***sgad*:** Peal **mesgad** ܡܣܓܕ

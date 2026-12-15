@@ -129,7 +129,7 @@ The Paael active participle takes the same *m-* prefix as all derived-stem parti
 **Formation Notes**
 
 - **Prefix:** *m-* (identical to Aphel participle prefix).
-- **Vowel pattern:** *m* + R1 + *a* + R2R2 + *e* + R3 (preserves gemination of R2). For ܐܠܦ (*ʾallep*, "teach"), the initial Alaph elides after *m-*: m.sg. ܡܠܦ (*mallep*), f.sg. ܡܠܦܐ (*mallpā*), m.pl. ܡܠܦܝܢ (*mallpīn*), f.pl. ܡܠܦܢ (*mallpān*).
+- **Vowel pattern:** *m* + R1 + *a* + R2R2 + *e* + R3 (preserves gemination of R2). For ܐܠܦ (*ʾallep*, "teach"), the initial Alaph elides after *m-*: m.sg. ܡܠܦ (*mallep*), f.sg. ܡܠܦܐ (*mallpā*), m.pl. ܡܠܦܝܢ (*mallpīn*), f.pl. ܡܠܦ̈ܢ (*mallpān*).
 - **Suffixes:** Standard participle endings: m.sg. (unmarked), f.sg. (*-ā*), m.pl. (*-īn*), f.pl. (*-ān*).
 
 **Comparison with Hebrew and Arabic**
@@ -342,7 +342,7 @@ Translate the following sentences, all containing Paael or worship verbs.
 4. ܡܒܪܟ ܐܢܐ ܠܐܠܗܐ (*Mbarrek ʾenā l-ʾAlāhā*)
 5. ܫܒܚܘ ܠܡܪܝܐ ܒܟܠ ܝܘܡ (*Šabbeḥ(w) l-Māryā b-kull yawm*)
 6. ܐܢܬ ܐܠܦܬ ܠܢ ܢܡܘܣܐ (*ʾAnt ʾallept lan nāmūsā*)
-7. ܕܟܝ ܡܝܐ ܠܡܥܡܘܕܝܬܐ (*Dakkī mayyā l-maʿmūdītā*)
+7. ܕܟܝ ܡ̈ܝܐ ܠܡܥܡܘܕܝܬܐ (*Dakkī mayyā l-maʿmūdītā*)
 8. ܡܢ ܡܫܚ ܒܡܫܚܐ (*Man mšaḥ b-mešḥā?*)
 
 **Exercise 4: Production Drill (English → Syriac Paael)**
@@ -386,7 +386,7 @@ Re-read the story in Section 7, then answer the following questions.
 - **Q2:** Aphel active participle m.sg. of *q-r-b* (*maqreb*), "bringing near / offering"
 - **Q3:** "The Spirit made known the truth."
 - **Q4:** Hebrew Hiphil — e.g., *hiqrīb* (brought near, from *q-r-b*)
-- **Q5:** m.sg.: *maqreb* (ܡܩܪܒ) / f.sg.: *maqrbā* (ܡܩܪܒܐ) / m.pl.: *maqrbīn* (ܡܩܪܒܝܢ) / f.pl.: *maqrbān* (ܡܩܪܒܢ)
+- **Q5:** m.sg.: *maqreb* (ܡܩܪܒ) / f.sg.: *maqrbā* (ܡܩܪܒܐ) / m.pl.: *maqrbīn* (ܡܩܪܒܝܢ) / f.pl.: *maqrbān* (ܡܩܪ̈ܒܢ)
 
 **Exercise 1: Identification**
 
@@ -408,7 +408,7 @@ Re-read the story in Section 7, then answer the following questions.
 **Exercise 2: Conjugation Drill**
 
 1. **Root *š-b-ḥ* (Paael: *šabbeḥ*)** — *Perfect:* 3 m.sg. ܫܒܚ (*šabbeḥ*), 3 f.sg. ܫܒܚܬ (*šabbḥat*), 2 m.sg. ܫܒܚܬ (*šabbeḥt*), 2 f.sg. ܫܒܚܬܝ (*šabbeḥt(y)*), 1 c.sg. ܫܒܚܬ (*šabbḥet*), 3 m.pl. ܫܒܚܘ (*šabbeḥ(w)*), 3 f.pl. ܫܒܚ / ܫܒܚܝ (*šabbeḥ*), 2 m.pl. ܫܒܚܬܘܢ (*šabbeḥtūn*), 2 f.pl. ܫܒܚܬܝܢ (*šabbeḥtēn*), 1 c.pl. ܫܒܚܢ (*šabbeḥn*). *Participle:* m.sg. ܡܫܒܚ (*mšabbeḥ*), f.sg. ܡܫܒܚܐ (*mšabbḥā*), m.pl. ܡܫܒܚܝܢ (*mšabbḥīn*), f.pl. ܡܫܒ̈ܚܢ (*mšabbḥān*).
-2. **Root *m-l-l* (Paael: *mallel*)** — *Perfect:* 3 m.sg. ܡܠܠ (*mallel*), 3 f.sg. ܡܠܠܬ (*mallat*), 2 m.sg. ܡܠܠܬ (*mallelt*), 2 f.sg. ܡܠܠܬܝ (*mallelt(y)*), 1 c.sg. ܡܠܠܬ (*mallet*), 3 m.pl. ܡܠܠܘ (*mallel(w)*), 3 f.pl. ܡܠܠ / ܡܠܠܝ (*mallel*), 2 m.pl. ܡܠܠܬܘܢ (*malleltūn*), 2 f.pl. ܡܠܠܬܝܢ (*malleltēn*), 1 c.pl. ܡܠܠܢ (*malleln*). *Participle:* m.sg. ܡܡܠܠ (*mmallel*), f.sg. ܡܡܠܠܐ (*mmallā*), m.pl. ܡܡܠܠܝܢ (*mmallīn*), f.pl. ܡܡ̈ܠܠܢ (*mmallān*). (In this geminate root the second and third radicals are the same letter; where the vowel between them drops, the three *l*-sounds are pronounced as one doubled *l*: *mallat*, *mallet*, *mmallā*.)
+2. **Root *m-l-l* (Paael: *mallel*)** — *Perfect:* 3 m.sg. ܡܠܠ (*mallel*), 3 f.sg. ܡܠܠܬ (*malllat*), 2 m.sg. ܡܠܠܬ (*mallelt*), 2 f.sg. ܡܠܠܬܝ (*mallelt(y)*), 1 c.sg. ܡܠܠܬ (*malllet*), 3 m.pl. ܡܠܠܘ (*mallel(w)*), 3 f.pl. ܡܠܠ / ܡܠܠܝ (*mallel*), 2 m.pl. ܡܠܠܬܘܢ (*malleltūn*), 2 f.pl. ܡܠܠܬܝܢ (*malleltēn*), 1 c.pl. ܡܠܠܢ (*malleln*). *Participle:* m.sg. ܡܡܠܠ (*mmallel*), f.sg. ܡܡܠܠܐ (*mmalllā*), m.pl. ܡܡܠܠܝܢ (*mmalllīn*), f.pl. ܡܡ̈ܠܠܢ (*mmalllān*). (Geminate verbs conjugate like strong verbs in the Paael: both Lamedhs of the root are preserved, and when the *e* drops before a vowel ending, the doubled middle Lamedh simplifies in speech before the final Lamedh, giving syllable division *mal-lat*, *mal-let*, *mmal-lā*.)
 
 **Exercise 3: Translation**
 

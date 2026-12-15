@@ -120,7 +120,7 @@ The **Ettaphal** is the passive counterpart of the Aphel (causative) stem. Its f
 The **Ethpaal** is the passive or reflexive of the Paael (intensive/factitive) stem. Its prefix is **ʾet-** attached to the Paael stem (with doubled R2 and *a* vowel after R2: **ʾetCaCCaC**; participle **metCaCCaC**). Since the Paael carries intensive or factitive meaning ("to bless", "to teach", "to send", "to sanctify"), the Ethpaal means **"to be blessed", "to be taught", "to be sent", "to be sanctified"** (or reflexively, "to sanctify oneself").
 
 - **Example 1:** Root *b-r-k* / Paael *barrek* (bless) → Ethpaal: **ʾetbarrak** ܐܬܒܪܟ "he was blessed".
-- **Example 2:** Root *ʾ-l-p* (*y-l-p*) / Paael *ʾallep* (teach) → Ethpaal: **ʾetallap** ܐܬܐܠܦ "he was taught / instructed".
+- **Example 2:** Root *y-l-p* / Paael *ʾallep* (teach) → Ethpaal: **ʾetyallap** ܐܬܝܠܦ "he was taught / instructed" (the historical initial *y-* of the root returns after *ʾet-*).
 - **Example 3:** Root *q-d-š* / Paael *qaddeš* (sanctify) → Ethpaal: **ʾetqaddaš** ܐܬܩܕܫ "he was sanctified" (participle **metqaddaš** ܡܬܩܕܫ).
 - **Example 4:** Root *š-d-r* / Paael *šaddar* (send) → Ethpaal: **ʾeštaddar** ܐܫܬܕܪ "he was sent" (with metathesis of *t* and *š*).
 
@@ -186,7 +186,7 @@ These words are central to Lesson 10 and to Syriac Christian literature generall
 | *d-k-y* | ܕܟܝ / ܐܬܕܟܝ | *dakkī* / *ʾetdakkī* | purify (Paael) / to be purified (Ethpaal) |
 | *š-b-q* | ܫܒܩ / ܐܫܬܒܩ | *šbaq* / *ʾeštbeq* | forgive, leave / to be forgiven |
 | *b-r-k* | ܒܪܟ / ܐܬܒܪܟ | *barrek* / *ʾetbarrak* | bless (Paael) / to be blessed (Ethpaal) |
-| *ʾ-l-p* (*y-l-p*) | ܐܠܦ / ܐܬܐܠܦ | *ʾallep* / *ʾetallap* | teach (Paael) / to be taught (Ethpaal) |
+| *y-l-p* | ܐܠܦ / ܐܬܝܠܦ | *ʾallep* / *ʾetyallap* | teach (Paael) / to be taught (Ethpaal) |
 | *m-š-ḥ* | ܡܫܚ / ܐܬܡܫܚ | *mšaḥ* / *ʾetmšaḥ* | anoint / to be anointed |
 | *ṣ-l-b* | ܨܠܒ / ܐܨܛܠܒ | *ṣlab* / *ʾeṣṭleb* | crucify / to be crucified |
 | *q-b-r* | ܩܒܪ / ܐܬܩܒܪ | *qbar* / *ʾetqbar* | bury / to be buried |
@@ -198,9 +198,9 @@ These words are central to Lesson 10 and to Syriac Christian literature generall
 | *m-k-k* | ܡܟܟ / ܐܬܡܟܟ | *makkek* / *ʾetmakkak* | humble (Paael) / to be humbled (Ethpaal) |
 | *ṭ-r-d* | ܛܪܕ / ܐܬܛܪܕ | *ṭrad* / *ʾeṭṭred* | cast out, expel / to be cast out |
 | *y-d-y* | ܐܘܕܝ / ܐܬܬܘܕܝ | *ʾawdī* / *ʾettawdī* | confess, give thanks (Aphel) / to be confessed (Ettaphal) |
-| *t-w-b* | ܬܒ / ܬܐܒ | *tāb* / *tāyeb* | return, repent (Peal perf. / ptcp.) |
+| *t-w-b* | ܬܒ / ܬܐܒ | *tāb* / *tāʾeb* | return, repent (Peal perf. / ptcp.) |
 | *y-l-d* | ܝܠܕ / ܐܬܝܠܕ | *ʾīled* / *ʾetīled* | give birth / to be born (Ethpeel) |
-| *n-h-r* | ܢܗܪ / ܐܬܢܗܪ | *nahhar* / *ʾetnahhar* | illuminate (Paael) / to be illumined (Ethpaal) |
+| *n-h-r* | ܐܢܗܪ / ܐܬܢܗܪ | *ʾanhar* / *ʾetnhar* | illuminate (Aphel; Paael *nahhar* also occurs) / to be illumined (Ethpeel) |
 | *m-l-y* | ܡܠܐ / ܐܬܡܠܝ | *mlā* / *ʾetmlī* | fill / to be filled |
 | *p-r-š* | ܦܪܫ / ܐܬܦܪܫ | *praš* / *ʾetpreš* | separate, distinguish / to be separated |
 | *ʾ-ḥ-d* | ܐܚܕ / ܐܬܐܚܕ | *ʾeḥad* / *ʾeteḥed* | seize, hold, shut / to be seized, shut |
@@ -256,9 +256,9 @@ w-nūrā (and-the-fire) lā (not) qerbat (approached) leh (to-him)
 
 ܘܝܘܚܢܢ ܐܬܢܗܪ ܡܢ ܢܘܗܪܗ
 
-*w-Yūḥannan ʾetnahhar men nūhreh*
+*w-Yūḥannan ʾetnhar men nūhreh*
 
-w-Yūḥannan (and-Yukhannan) ʾetnahhar (was-illumined) men (from) nūhreh (his-light)
+w-Yūḥannan (and-Yukhannan) ʾetnhar (was-illumined) men (from) nūhreh (his-light)
 
 *→ and Yukhannan was illumined by his light.*
 
@@ -348,9 +348,9 @@ Identify the stem of each verb form (Peal, Paael, Aphel, Ethpeel, Ethpaal, or Et
 6. *ʾetʿmed* ܐܬܥܡܕ
 7. *ʾettaqrab* ܐܬܬܩܪܒ
 8. *brīk* ܒܪܝܟ
-9. *ʾetnahhar* ܐܬܢܗܪ
+9. *ʾetnhar* ܐܬܢܗܪ
 10. *ʾetmšaḥ* ܐܬܡܫܚ
-11. *ʾetallap* ܐܬܐܠܦ
+11. *ʾetyallap* ܐܬܝܠܦ
 12. *ʾetpreš* ܐܬܦܪܫ
 
 **Exercise 2: Active to Passive Transformation**
@@ -419,9 +419,9 @@ Re-read the story in Section 7 and answer the following questions in English.
 6. *ʾetʿmed* — Ethpeel — "he was baptized"
 7. *ʾettaqrab* — Ettaphal (passive of Aphel *ʾaqreb*) — "he/it was offered / brought near"
 8. *brīk* — Peal passive participle — "blessed" (adjective)
-9. *ʾetnahhar* — Ethpaal (passive of Paael *nahhar* "illumine") — "he was illumined"
+9. *ʾetnhar* — Ethpeel (passive of *nhar* / Aphel *ʾanhar* "illumine") — "he was illumined"
 10. *ʾetmšaḥ* — Ethpeel — "he was anointed"
-11. *ʾetallap* — Ethpaal (passive of Paael *ʾallep*) — "he was taught / instructed"
+11. *ʾetyallap* — Ethpaal (passive/reflexive of Paael *ʾallep*, reverting to historical root *y-l-p*) — "he was taught / instructed"
 12. *ʾetpreš* — Ethpeel — "he was separated"
 
 **Exercise 2: Active to Passive**
@@ -430,7 +430,7 @@ Re-read the story in Section 7 and answer the following questions in English.
 2. *ʾetbarrak ʿammā (men kāhnā)* — The people were blessed (by the priest).
 3. *ʾeštaddar(w) ʾesṭraṭyōṭē* — The soldiers were sent.
 4. *ʾetḥayyī ḥallāšā* — The weak man was saved / preserved alive.
-5. *ʾetallap(w) talmīdē* — The disciples were taught.
+5. *ʾetyallap(w) talmīdē* — The disciples were taught.
 6. *ʾettqīm mītā* — The dead man was raised. (Hollow root: the Ettaphal.)
 
 **Exercise 3: Translation**

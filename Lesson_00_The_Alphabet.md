@@ -197,8 +197,8 @@ The 22 letter names learned in Section 2 (Alaph, Beth, Gamal … Taw) count as t
 | ܐܣܛܪܢܓܠܐ | ʾEsṭrangelā | f | "Rounded" script |
 | ܣܦܪܐ | sāprā | m | Scribe, writer |
 | ܟܬܒܐ | ktābā | m | Book, scripture |
-| ܡܓܠܬܐ | megaltā | f | Scroll |
+| ܡܓܠܬܐ | mgaltā | f | Scroll |
 | ܟܪܛܝܣܐ | karṭīsā | m | Parchment, document |
 | ܩܢܝܐ | qanyā | m | Reed, pen |
-| ܕܝܘܬܐ | dīyūtā | f | Ink |
+| ܕܝܘܬܐ | dyūtā | f | Ink |
 | ܢܡܘܣܐ | nāmūsā | m | Law (from Gk Nomos) |

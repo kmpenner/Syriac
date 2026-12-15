@@ -504,7 +504,7 @@ The following 15 common Aphel verbs expand your repertoire of causative verbs in
 | ܐܣܓܝ | *ʾasgī* | s-g-y | multiply, increase |
 | ܐܘܟܠ | *ʾawkel* | ʾ-k-l | feed |
 | ܐܘܬܒ | *ʾawteb* | y-t-b | seat, settle |
-| ܐܥܠ | *ʾaʿʿel* | ʿ-l-l | bring in |
+| ܐܥܠ | *ʾaʿel* | ʿ-l-l | bring in |
 | ܐܣܩ | *ʾasseq* | s-l-q (*l* assimilates) | bring up |
 | ܐܚܬ | *ʾaḥḥet* | n-ḥ-t (*n* assimilates) | bring down |
 | ܐܦܢܝ | *ʾapnī* | p-n-y | turn back, convert |

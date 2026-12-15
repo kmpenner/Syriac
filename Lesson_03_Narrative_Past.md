@@ -315,18 +315,18 @@ The following 28 words supplement this lesson's vocabulary. Most are nouns built
 | ܩܘܪܒܐ | qūrbā | m. noun | drawing near, approach | from root q-r-b (to draw near) |
 | ܪܕܘܦܝܐ | rdūpyā | m. noun | pursuit, persecution | from root r-d-p (to pursue) |
 | ܡܣܩܢܐ | masqānā | m. noun | stairs, ladder, ascent | from root s-l-q (to ascend) |
-| ܦܠܚܘܬܐ | plḥūtā | f. noun | service, labor | from root p-l-ḥ (to serve) |
+| ܦܠܚܘܬܐ | pālḥūtā | f. noun | service, labor | from root p-l-ḥ (to serve) |
 | ܕܘܪܟܐ | dūrkā | m. noun | treading | from root d-r-k (to tread) |
 | ܥܡܘܕܐ | ʿammūdā | m. noun | pillar, column | from root ʿ-m-d |
 | ܫܠܝܛܐ | šallīṭā | m. noun | authority, ruler | from root š-l-ṭ (to rule) |
-| ܪܓܡܐ | regmā | m. noun | stoning, lapidation | from root r-g-m (to stone) |
-| ܡܛܪܬܐ | maṭartā | f. noun | guard, watch | from root n-ṭ-r (to watch) |
+| ܪܓܡܐ | rgāmā | m. noun | stoning, lapidation | from root r-g-m (to stone) |
+| ܡܛܪܬܐ | maṭṭartā | f. noun | guard, watch | from root n-ṭ-r (to watch) |
 | ܢܛܘܪܘܬܐ | nāṭōrūtā | f. noun | watching, guarding | from root n-ṭ-r (to watch) |
 | ܟܝܢܐ | kyānā | m. noun | nature, being | from root k-w-n (to be) |
-| ܣܒܥܘܬܐ | sbʿūtā | f. noun | satisfaction, plenty | from root s-b-ʿ (to be satisfied) |
+| ܣܒܥܘܬܐ | sabʿūtā | f. noun | satisfaction, plenty | from root s-b-ʿ (to be satisfied) |
 | ܓܪܒܐ | garbā | m. noun | scab, leprosy | from root g-r-b |
-| ܫܒܝܐ | šabyā | m. noun | captive, prisoner | from root š-b-y (to capture) |
+| ܫܒܝܐ | šebyā | m. noun | captivity, captives | from root š-b-y (to capture); cf. *šabyā* "captive" |
 | ܡܡܠܠܐ | mamllā | m. noun | speech, discourse | from root m-l-l (to speak) |
-| ܓܠܝܘܬܐ | gelyūtā | f. noun | revelation, manifestation | from root g-l-y (to reveal) |
+| ܓܠܝܘܬܐ | galyūtā | f. noun | revelation, manifestation | from root g-l-y (to reveal) |
 | ܥܕܡܐ | ʿdammā | preposition | until, as far as | used in past narrative |
 | ܡܕܒܪܢܐ | mdabbrānā | m. noun | leader, guide | from root d-b-r (to lead) |

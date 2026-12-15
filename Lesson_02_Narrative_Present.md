@@ -331,7 +331,7 @@ The following 31 words supplement this lesson's vocabulary. Most are nouns built
 | ܦܘܠܚܢܐ | pūlḥānā | m. noun | labor, service | from root p-l-ḥ (to serve) |
 | ܢܛܘܪܬܐ | nṭūrtā | f. noun | watching, custody | from root n-ṭ-r (to guard) |
 | ܒܣܝܡܘܬܐ | bassīmūtā | f. noun | kindness, gentleness | from root b-s-m (to be pleasant) |
-| ܠܒܟܬܐ | lebkātā | f. noun | capture, hold | from root l-b-k (to hold) |
+| ܠܒܟܬܐ | lbaktā | f. noun | capture, hold | from root l-b-k (to hold) |
 | ܡܣܟܢܘܬܐ | meskēnūtā | f. noun | poverty, want | abstract noun |
 | ܦܠܓܘܬܐ | palgūtā | f. noun | division, half | from root p-l-g (to divide) |
 | ܩܠܦܬܐ | qlāptā | f. noun | shell, bark, scale | |
@@ -351,6 +351,6 @@ The following 31 words supplement this lesson's vocabulary. Most are nouns built
 | ܕܒܝܩܘܬܐ | dbīqūtā | f. noun | clinging, adhesion | from root d-b-q (to cling) |
 | ܩܕܝܫܘܬܐ | qaddīšūtā | f. noun | holiness, sanctity | from root q-d-š (to be holy) |
 | ܪܒܘܬܐ | rabbūtā | f. noun | greatness, majesty | from root r-b-b (to be great) |
-| ܥܪܛܠܝܘܬܐ | ʿarṭlāyūtā | f. noun | nakedness, exposure | from root ʿ-r-ṭ-l (to be naked) |
+| ܥܪܛܠܝܘܬܐ | ʿarṭellāyūtā | f. noun | nakedness, exposure | from root ʿ-r-ṭ-l (to be naked) |
 | ܕܘܒܪܐ | dubbārā | m. noun | conduct, way of life | from root d-b-r (to lead) |
 | ܪܘܡܐ | rawmā | m. noun | height, elevation | from root r-w-m (to be high) |

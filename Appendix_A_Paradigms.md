@@ -89,12 +89,12 @@ On a **plural** noun the suffixes take a *y* link: ܡܠܟܝ̈ malkay 'my kings',
 | Person | Syriac | Translit. | | Person | Syriac | Translit. |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
 | **3 m.sg.** | ܢܩܛܘܠ | neqṭūl | | **3 m.pl.** | ܢܩܛܠܘܢ | neqṭlūn |
-| **3 f.sg.** | ܬܩܛܘܠ | teqṭūl | | **3 f.pl.** | ܢܩܛܠܢ | neqṭlān |
+| **3 f.sg.** | ܬܩܛܘܠ | teqṭūl | | **3 f.pl.** | ܢܩܛ̈ܠܢ | neqṭlān |
 | **2 m.sg.** | ܬܩܛܘܠ | teqṭūl | | **2 m.pl.** | ܬܩܛܠܘܢ | teqṭlūn |
-| **2 f.sg.** | ܬܩܛܠܝܢ | teqṭlīn | | **2 f.pl.** | ܬܩܛܠܢ | teqṭlān |
+| **2 f.sg.** | ܬܩܛܠܝܢ | teqṭlīn | | **2 f.pl.** | ܬܩܛ̈ܠܢ | teqṭlān |
 | **1 c.sg.** | ܐܩܛܘܠ | ʾeqṭūl | | **1 c.pl.** | ܢܩܛܘܠ | neqṭūl |
 
-**Imperative** [L9] — m.sg. ܩܛܘܠ qṭūl, f.sg. ܩܛܘܠܝ qṭūl(y), m.pl. ܩܛܘܠܘ qṭūl(w), f.pl. ܩܛܘܠܝܢ qṭūlēn. Irregular: ܙܠ zel 'go!', ܬܐ tā 'come!', ܗܒ hab 'give!'. Negative commands use ܠܐ lā + imperfect: ܠܐ ܬܩܛܘܠ lā teqṭūl 'do not kill!'.
+**Imperative** [L9] — m.sg. ܩܛܘܠ qṭūl, f.sg. ܩܛܘܠܝ qṭūl(y), m.pl. ܩܛܘܠܘ qṭūl(w), f.pl. ܩܛܘܠ̈ܝܢ qṭūlēn. Irregular: ܙܠ zel 'go!', ܬܐ tā 'come!', ܗܒ hab 'give!'. Negative commands use ܠܐ lā + imperfect: ܠܐ ܬܩܛܘܠ lā teqṭūl 'do not kill!'.
 
 **Participles** [L2, L10]
 
