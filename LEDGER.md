@@ -66,7 +66,8 @@
 
 ## 4. Open Questions & Unresolved Issues
 
-- **[OPEN - PENDING KEN REVIEW]**: Course weights (10/10/15/25/40) and Moodle shell creation for RELS 4XX.
+- **[2026-12-16] Live Moodle Shell**: Course ID `50003` (`202710-RELS-497.10-Directed Study: Syriac`, visible, enrolled student: Demarquis Moss). Populated with Syllabus, Schedule, `Syriac_Textbook.pdf`, Syriac Glossary (`cmid=1466679`, 412 entries), Flash Pro link, Office Hours link, 13 interactive lesson quizzes (`1466680`–`1466692`, Immediate feedback, unlimited attempts), and 3 hidden exams (`Module 1 Test` `1466693`, `Module 2 Test` `1466694`, `Final Exam` `1466695`) organized into Modules 1–3.
+- **[OPEN - PENDING KEN REVIEW]**: Course weights (10/10/15/25/40) for RELS 497.10.
 - **[OPEN - FUTURE PHASE]**: Audio recordings (Ken will record audio; SEDRA has no audio).
 - **[2026-11-17] Flash Pro deck published**: corrected 420-card deck pushed to kmpenner/flash-pro (commit bf6cb8b; catalog totalCards 420). Browsers that loaded the October copy keep it until the deck is deleted and reloaded. After any TSV change, copy `flashpro/syriac_yukhannan.json` to flash-pro `data/` and update `totalCards` in both catalog files.
 - **[OPEN - KEN]**: The syllabus promises weekly vocabulary quizzes (10%, lowest two dropped), but no quiz bank exists; decide the format (e.g. 10 items per lesson from the TSV, Syriac to English).
