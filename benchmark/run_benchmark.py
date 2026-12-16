@@ -201,6 +201,8 @@ def norm_syriac(s: str) -> str:
 
 
 def grade_item(it: dict, response: str) -> dict:
+    if str(response).startswith("[API_ERROR"):
+        return {"score": None, "correct": None, "predicted": "[API_ERROR]"}
     fmt = it["format"]
     if fmt == "mc":
         pred = extract_mc_letter(response)
@@ -249,9 +251,9 @@ def write_diagnostic_report(run_dir: str, model_label: str, records: list):
         f"used: {', '.join(sorted({str(r.get('effort_used')) for r in records}))}. "
         f"Answer cost: ${sum(r.get('cost_usd') or 0 for r in records):.4f}"
         f" ({sum(1 for r in records if r.get('cost_usd') is None)} items without a reported cost). "
-        f"Latency: {sum(r.get('latency_s') or 0 for r in records):.0f} s summed over calls, "
-        f"median {sorted(r.get('latency_s') or 0 for r in records)[len(records)//2]:.1f} s per item. "
-        f"API errors: {sum(1 for r in records if str(r.get('response','')).startswith('[API_ERROR'))}.",
+        f"Latency: {sum(ok_lat := sorted(r.get('latency_s') or 0 for r in records if not str(r.get('response','')).startswith('[API_ERROR'))):.0f} s summed over calls, "
+        f"median {(ok_lat[len(ok_lat)//2] if ok_lat else 0):.1f} s per item. "
+        f"API errors: {sum(1 for r in records if str(r.get('response','')).startswith('[API_ERROR'))} (excluded from scores and latency).",
         "",
         "## 1. Executive Scoreboard",
         "",
