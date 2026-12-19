@@ -1,0 +1,1359 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<quiz>
+  <question type="category">
+    <category><text>$course$/Vocabulary_Quizzes/Vocab_L01</text></category>
+  </question>
+  <question type="multichoice">
+    <name><text>Vocab L01 Q01 (ʾūrḥā)</text></name>
+    <questiontext format="html"><text><![CDATA[<p>What is the meaning of the Syriac word <span style="font-size:1.4em;" dir="rtl">ܐܘܪܚܐ</span> (<em>ʾūrḥā</em>)?</p>]]></text></questiontext>
+    <defaultgrade>1.0</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answer fraction="100" format="html"><text><![CDATA[<p>way, road</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>reed, pen</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>knowledge</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>rib, side</p>]]></text></answer>
+  </question>
+  <question type="multichoice">
+    <name><text>Vocab L01 Q02 (hennēn)</text></name>
+    <questiontext format="html"><text><![CDATA[<p>What is the meaning of the Syriac word <span style="font-size:1.4em;" dir="rtl">ܗܢܝܢ</span> (<em>hennēn</em>)?</p>]]></text></questiontext>
+    <defaultgrade>1.0</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answer fraction="100" format="html"><text><![CDATA[<p>They (f)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>They (m)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>She / It</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>He / It</p>]]></text></answer>
+  </question>
+  <question type="multichoice">
+    <name><text>Vocab L01 Q03 (besrā)</text></name>
+    <questiontext format="html"><text><![CDATA[<p>What is the meaning of the Syriac word <span style="font-size:1.4em;" dir="rtl">ܒܣܪܐ</span> (<em>besrā</em>)?</p>]]></text></questiontext>
+    <defaultgrade>1.0</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answer fraction="100" format="html"><text><![CDATA[<p>flesh</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>light</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>water</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>river</p>]]></text></answer>
+  </question>
+  <question type="multichoice">
+    <name><text>Vocab L01 Q04 (mešḥā)</text></name>
+    <questiontext format="html"><text><![CDATA[<p>What is the meaning of the Syriac word <span style="font-size:1.4em;" dir="rtl">ܡܫܚܐ</span> (<em>mešḥā</em>)?</p>]]></text></questiontext>
+    <defaultgrade>1.0</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answer fraction="100" format="html"><text><![CDATA[<p>oil, ointment</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>poverty, want</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>opening, door</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>sabbath, week</p>]]></text></answer>
+  </question>
+  <question type="multichoice">
+    <name><text>Vocab L01 Q05 (mdīttā)</text></name>
+    <questiontext format="html"><text><![CDATA[<p>What is the meaning of the Syriac word <span style="font-size:1.4em;" dir="rtl">ܡܕܝܢܬܐ</span> (<em>mdīttā</em>)?</p>]]></text></questiontext>
+    <defaultgrade>1.0</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answer fraction="100" format="html"><text><![CDATA[<p>city</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>John</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>king</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>bone</p>]]></text></answer>
+  </question>
+  <question type="multichoice">
+    <name><text>Vocab L01 Q06 (mayyā)</text></name>
+    <questiontext format="html"><text><![CDATA[<p>What is the meaning of the Syriac word <span style="font-size:1.4em;" dir="rtl">ܡ̈ܝܐ</span> (<em>mayyā</em>)?</p>]]></text></questiontext>
+    <defaultgrade>1.0</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answer fraction="100" format="html"><text><![CDATA[<p>water</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>light</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>flesh</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>river</p>]]></text></answer>
+  </question>
+  <question type="multichoice">
+    <name><text>Vocab L01 Q07 (hennōn)</text></name>
+    <questiontext format="html"><text><![CDATA[<p>What is the meaning of the Syriac word <span style="font-size:1.4em;" dir="rtl">ܗܢܘܢ</span> (<em>hennōn</em>)?</p>]]></text></questiontext>
+    <defaultgrade>1.0</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answer fraction="100" format="html"><text><![CDATA[<p>They (m)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>They (f)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>She / It</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>He / It</p>]]></text></answer>
+  </question>
+  <question type="multichoice">
+    <name><text>Vocab L01 Q08 (hayklā)</text></name>
+    <questiontext format="html"><text><![CDATA[<p>What is the meaning of the Syriac word <span style="font-size:1.4em;" dir="rtl">ܗܝܟܠܐ</span> (<em>hayklā</em>)?</p>]]></text></questiontext>
+    <defaultgrade>1.0</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answer fraction="100" format="html"><text><![CDATA[<p>temple, palace</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>scribe, writer</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>place, country</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>labor, service</p>]]></text></answer>
+  </question>
+  <question type="multichoice">
+    <name><text>Vocab L01 Q09 (ʾant(y))</text></name>
+    <questiontext format="html"><text><![CDATA[<p>What is the meaning of the Syriac word <span style="font-size:1.4em;" dir="rtl">ܐܢܬܝ</span> (<em>ʾant(y)</em>)?</p>]]></text></questiontext>
+    <defaultgrade>1.0</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answer fraction="100" format="html"><text><![CDATA[<p>You (f)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>He / It</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>You (m)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>They (f)</p>]]></text></answer>
+  </question>
+  <question type="multichoice">
+    <name><text>Vocab L01 Q10 (garmā)</text></name>
+    <questiontext format="html"><text><![CDATA[<p>What is the meaning of the Syriac word <span style="font-size:1.4em;" dir="rtl">ܓܪܡܐ</span> (<em>garmā</em>)?</p>]]></text></questiontext>
+    <defaultgrade>1.0</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answer fraction="100" format="html"><text><![CDATA[<p>bone</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>John</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>king</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>city</p>]]></text></answer>
+  </question>
+  <question type="category">
+    <category><text>$course$/Vocabulary_Quizzes/Vocab_L02</text></category>
+  </question>
+  <question type="multichoice">
+    <name><text>Vocab L02 Q01 (ṣebʿā)</text></name>
+    <questiontext format="html"><text><![CDATA[<p>What is the meaning of the Syriac word <span style="font-size:1.4em;" dir="rtl">ܨܒܥܐ</span> (<em>ṣebʿā</em>)?</p>]]></text></questiontext>
+    <defaultgrade>1.0</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answer fraction="100" format="html"><text><![CDATA[<p>finger</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>scroll</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>father</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>mother</p>]]></text></answer>
+  </question>
+  <question type="multichoice">
+    <name><text>Vocab L02 Q02 (dūkrānā)</text></name>
+    <questiontext format="html"><text><![CDATA[<p>What is the meaning of the Syriac word <span style="font-size:1.4em;" dir="rtl">ܕܘܟܪܢܐ</span> (<em>dūkrānā</em>)?</p>]]></text></questiontext>
+    <defaultgrade>1.0</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answer fraction="100" format="html"><text><![CDATA[<p>memory, remembrance</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>Law (from Gk Nomos)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>parchment, document</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>Addai (proper name)</p>]]></text></answer>
+  </question>
+  <question type="multichoice">
+    <name><text>Vocab L02 Q03 (dubbārā)</text></name>
+    <questiontext format="html"><text><![CDATA[<p>What is the meaning of the Syriac word <span style="font-size:1.4em;" dir="rtl">ܕܘܒܪܐ</span> (<em>dubbārā</em>)?</p>]]></text></questiontext>
+    <defaultgrade>1.0</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answer fraction="100" format="html"><text><![CDATA[<p>way of life, conduct</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>aim, gaze, spectacle</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>fear, object of fear</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>Law (from Gk Nomos)</p>]]></text></answer>
+  </question>
+  <question type="multichoice">
+    <name><text>Vocab L02 Q04 (gmīrūtā)</text></name>
+    <questiontext format="html"><text><![CDATA[<p>What is the meaning of the Syriac word <span style="font-size:1.4em;" dir="rtl">ܓܡܝܪܘܬܐ</span> (<em>gmīrūtā</em>)?</p>]]></text></questiontext>
+    <defaultgrade>1.0</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answer fraction="100" format="html"><text><![CDATA[<p>completion, perfection</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>step, degree, stairway</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>watching, guardianship</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>forgiveness, remission</p>]]></text></answer>
+  </question>
+  <question type="multichoice">
+    <name><text>Vocab L02 Q05 (bassīmūtā)</text></name>
+    <questiontext format="html"><text><![CDATA[<p>What is the meaning of the Syriac word <span style="font-size:1.4em;" dir="rtl">ܒܣܝܡܘܬܐ</span> (<em>bassīmūtā</em>)?</p>]]></text></questiontext>
+    <defaultgrade>1.0</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answer fraction="100" format="html"><text><![CDATA[<p>kindness, sweetness</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>Law (from Gk Nomos)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>parchment, document</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>Addai (proper name)</p>]]></text></answer>
+  </question>
+  <question type="multichoice">
+    <name><text>Vocab L02 Q06 (syāgā)</text></name>
+    <questiontext format="html"><text><![CDATA[<p>What is the meaning of the Syriac word <span style="font-size:1.4em;" dir="rtl">ܣܝܓܐ</span> (<em>syāgā</em>)?</p>]]></text></questiontext>
+    <defaultgrade>1.0</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answer fraction="100" format="html"><text><![CDATA[<p>enclosure, hedge</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>tongue, language</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>leader, governor</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>sending, mission</p>]]></text></answer>
+  </question>
+  <question type="multichoice">
+    <name><text>Vocab L02 Q07 (qaddīšūtā)</text></name>
+    <questiontext format="html"><text><![CDATA[<p>What is the meaning of the Syriac word <span style="font-size:1.4em;" dir="rtl">ܩܕܝܫܘܬܐ</span> (<em>qaddīšūtā</em>)?</p>]]></text></questiontext>
+    <defaultgrade>1.0</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answer fraction="100" format="html"><text><![CDATA[<p>holiness, sanctity</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>encounter, meeting</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>bark, scale, shell</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>change, alteration</p>]]></text></answer>
+  </question>
+  <question type="multichoice">
+    <name><text>Vocab L02 Q08 (rawmā)</text></name>
+    <questiontext format="html"><text><![CDATA[<p>What is the meaning of the Syriac word <span style="font-size:1.4em;" dir="rtl">ܪܘܡܐ</span> (<em>rawmā</em>)?</p>]]></text></questiontext>
+    <defaultgrade>1.0</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answer fraction="100" format="html"><text><![CDATA[<p>height, elevation</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>Human, son of man</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>garment, clothing</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>capture, grasping</p>]]></text></answer>
+  </question>
+  <question type="multichoice">
+    <name><text>Vocab L02 Q09 (dbīqūtā)</text></name>
+    <questiontext format="html"><text><![CDATA[<p>What is the meaning of the Syriac word <span style="font-size:1.4em;" dir="rtl">ܕܒܝܩܘܬܐ</span> (<em>dbīqūtā</em>)?</p>]]></text></questiontext>
+    <defaultgrade>1.0</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answer fraction="100" format="html"><text><![CDATA[<p>clinging, adherence</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>Law (from Gk Nomos)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>parchment, document</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>Addai (proper name)</p>]]></text></answer>
+  </question>
+  <question type="multichoice">
+    <name><text>Vocab L02 Q10 (qlāptā)</text></name>
+    <questiontext format="html"><text><![CDATA[<p>What is the meaning of the Syriac word <span style="font-size:1.4em;" dir="rtl">ܩܠܦܬܐ</span> (<em>qlāptā</em>)?</p>]]></text></questiontext>
+    <defaultgrade>1.0</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answer fraction="100" format="html"><text><![CDATA[<p>bark, scale, shell</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>encounter, meeting</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>holiness, sanctity</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>change, alteration</p>]]></text></answer>
+  </question>
+  <question type="category">
+    <category><text>$course$/Vocabulary_Quizzes/Vocab_L03</text></category>
+  </question>
+  <question type="multichoice">
+    <name><text>Vocab L03 Q01 (nāṭōrūtā)</text></name>
+    <questiontext format="html"><text><![CDATA[<p>What is the meaning of the Syriac word <span style="font-size:1.4em;" dir="rtl">ܢܛܘܪܘܬܐ</span> (<em>nāṭōrūtā</em>)?</p>]]></text></questiontext>
+    <defaultgrade>1.0</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answer fraction="100" format="html"><text><![CDATA[<p>watching, guardianship</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>completion, perfection</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>step, degree, stairway</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>forgiveness, remission</p>]]></text></answer>
+  </question>
+  <question type="multichoice">
+    <name><text>Vocab L03 Q02 (masqānā)</text></name>
+    <questiontext format="html"><text><![CDATA[<p>What is the meaning of the Syriac word <span style="font-size:1.4em;" dir="rtl">ܡܣܩܢܐ</span> (<em>masqānā</em>)?</p>]]></text></questiontext>
+    <defaultgrade>1.0</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answer fraction="100" format="html"><text><![CDATA[<p>ascent, rising</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>scribe, writer</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>temple, palace</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>place, country</p>]]></text></answer>
+  </question>
+  <question type="multichoice">
+    <name><text>Vocab L03 Q03 (sabʿūtā)</text></name>
+    <questiontext format="html"><text><![CDATA[<p>What is the meaning of the Syriac word <span style="font-size:1.4em;" dir="rtl">ܣܒܥܘܬܐ</span> (<em>sabʿūtā</em>)?</p>]]></text></questiontext>
+    <defaultgrade>1.0</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answer fraction="100" format="html"><text><![CDATA[<p>satiety, fullness</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>Human, son of man</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>garment, clothing</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>capture, grasping</p>]]></text></answer>
+  </question>
+  <question type="multichoice">
+    <name><text>Vocab L03 Q04 (mamllā)</text></name>
+    <questiontext format="html"><text><![CDATA[<p>What is the meaning of the Syriac word <span style="font-size:1.4em;" dir="rtl">ܡܡܠܠܐ</span> (<em>mamllā</em>)?</p>]]></text></questiontext>
+    <defaultgrade>1.0</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answer fraction="100" format="html"><text><![CDATA[<p>speech, discourse</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>Human, son of man</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>garment, clothing</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>capture, grasping</p>]]></text></answer>
+  </question>
+  <question type="multichoice">
+    <name><text>Vocab L03 Q05 (šrā)</text></name>
+    <questiontext format="html"><text><![CDATA[<p>What is the meaning of the Syriac word <span style="font-size:1.4em;" dir="rtl">ܫܪܐ</span> (<em>šrā</em>)?</p>]]></text></questiontext>
+    <defaultgrade>1.0</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answer fraction="100" format="html"><text><![CDATA[<p>to loosen, release</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>to entrust, charge</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>to give life, save</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>to deliver, rescue</p>]]></text></answer>
+  </question>
+  <question type="multichoice">
+    <name><text>Vocab L03 Q06 (pālḥūtā)</text></name>
+    <questiontext format="html"><text><![CDATA[<p>What is the meaning of the Syriac word <span style="font-size:1.4em;" dir="rtl">ܦܠܚܘܬܐ</span> (<em>pālḥūtā</em>)?</p>]]></text></questiontext>
+    <defaultgrade>1.0</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answer fraction="100" format="html"><text><![CDATA[<p>service, husbandry</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>encounter, meeting</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>holiness, sanctity</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>bark, scale, shell</p>]]></text></answer>
+  </question>
+  <question type="multichoice">
+    <name><text>Vocab L03 Q07 (ʾīled)</text></name>
+    <questiontext format="html"><text><![CDATA[<p>What is the meaning of the Syriac word <span style="font-size:1.4em;" dir="rtl">ܝܠܕ</span> (<em>ʾīled</em>)?</p>]]></text></questiontext>
+    <defaultgrade>1.0</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answer fraction="100" format="html"><text><![CDATA[<p>to give birth</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>to bring down</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>to make known</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>to call, read</p>]]></text></answer>
+  </question>
+  <question type="multichoice">
+    <name><text>Vocab L03 Q08 (rgāmā)</text></name>
+    <questiontext format="html"><text><![CDATA[<p>What is the meaning of the Syriac word <span style="font-size:1.4em;" dir="rtl">ܪܓܡܐ</span> (<em>rgāmā</em>)?</p>]]></text></questiontext>
+    <defaultgrade>1.0</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answer fraction="100" format="html"><text><![CDATA[<p>stoning</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>kingdom</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>village</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>leprosy</p>]]></text></answer>
+  </question>
+  <question type="multichoice">
+    <name><text>Vocab L03 Q09 (sleq)</text></name>
+    <questiontext format="html"><text><![CDATA[<p>What is the meaning of the Syriac word <span style="font-size:1.4em;" dir="rtl">ܣܠܩ</span> (<em>sleq</em>)?</p>]]></text></questiontext>
+    <defaultgrade>1.0</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answer fraction="100" format="html"><text><![CDATA[<p>to ascend, go up</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>to find, be able</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>to destroy, lose</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>to fast, abstain</p>]]></text></answer>
+  </question>
+  <question type="multichoice">
+    <name><text>Vocab L03 Q10 (garbā)</text></name>
+    <questiontext format="html"><text><![CDATA[<p>What is the meaning of the Syriac word <span style="font-size:1.4em;" dir="rtl">ܓܪܒܐ</span> (<em>garbā</em>)?</p>]]></text></questiontext>
+    <defaultgrade>1.0</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answer fraction="100" format="html"><text><![CDATA[<p>leprosy</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>kingdom</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>village</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>stoning</p>]]></text></answer>
+  </question>
+  <question type="category">
+    <category><text>$course$/Vocabulary_Quizzes/Vocab_L04</text></category>
+  </question>
+  <question type="multichoice">
+    <name><text>Vocab L04 Q01 (kēnā)</text></name>
+    <questiontext format="html"><text><![CDATA[<p>What is the meaning of the Syriac word <span style="font-size:1.4em;" dir="rtl">ܟܐܢܐ</span> (<em>kēnā</em>)?</p>]]></text></questiontext>
+    <defaultgrade>1.0</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answer fraction="100" format="html"><text><![CDATA[<p>just, righteous</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>deep, profound</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>rich, wealthy</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>first, former</p>]]></text></answer>
+  </question>
+  <question type="multichoice">
+    <name><text>Vocab L04 Q02 (rēšā)</text></name>
+    <questiontext format="html"><text><![CDATA[<p>What is the meaning of the Syriac word <span style="font-size:1.4em;" dir="rtl">ܪܝܫܐ</span> (<em>rēšā</em>)?</p>]]></text></questiontext>
+    <defaultgrade>1.0</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answer fraction="100" format="html"><text><![CDATA[<p>head, chief</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>earth, land</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>stone, rock</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>word, Logos</p>]]></text></answer>
+  </question>
+  <question type="multichoice">
+    <name><text>Vocab L04 Q03 (mā)</text></name>
+    <questiontext format="html"><text><![CDATA[<p>What is the meaning of the Syriac word <span style="font-size:1.4em;" dir="rtl">ܡܐ</span> (<em>mā</em>)?</p>]]></text></questiontext>
+    <defaultgrade>1.0</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answer fraction="100" format="html"><text><![CDATA[<p>what</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>We</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>He / It</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>You (m)</p>]]></text></answer>
+  </question>
+  <question type="multichoice">
+    <name><text>Vocab L04 Q04 (meskēnā)</text></name>
+    <questiontext format="html"><text><![CDATA[<p>What is the meaning of the Syriac word <span style="font-size:1.4em;" dir="rtl">ܡܣܟܢܐ</span> (<em>meskēnā</em>)?</p>]]></text></questiontext>
+    <defaultgrade>1.0</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answer fraction="100" format="html"><text><![CDATA[<p>poor, humble</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>Great, large</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>mighty, hero</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>rich, wealthy</p>]]></text></answer>
+  </question>
+  <question type="multichoice">
+    <name><text>Vocab L04 Q05 (drāʿā)</text></name>
+    <questiontext format="html"><text><![CDATA[<p>What is the meaning of the Syriac word <span style="font-size:1.4em;" dir="rtl">ܕܪܥܐ</span> (<em>drāʿā</em>)?</p>]]></text></questiontext>
+    <defaultgrade>1.0</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answer fraction="100" format="html"><text><![CDATA[<p>arm</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>God</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>ink</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>sun</p>]]></text></answer>
+  </question>
+  <question type="multichoice">
+    <name><text>Vocab L04 Q06 (gabbārā)</text></name>
+    <questiontext format="html"><text><![CDATA[<p>What is the meaning of the Syriac word <span style="font-size:1.4em;" dir="rtl">ܓܢܒܪܐ</span> (<em>gabbārā</em>)?</p>]]></text></questiontext>
+    <defaultgrade>1.0</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answer fraction="100" format="html"><text><![CDATA[<p>mighty, hero</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>Great, large</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>poor, humble</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>rich, wealthy</p>]]></text></answer>
+  </question>
+  <question type="multichoice">
+    <name><text>Vocab L04 Q07 (ʿammīqā)</text></name>
+    <questiontext format="html"><text><![CDATA[<p>What is the meaning of the Syriac word <span style="font-size:1.4em;" dir="rtl">ܥܡܝܩܐ</span> (<em>ʿammīqā</em>)?</p>]]></text></questiontext>
+    <defaultgrade>1.0</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answer fraction="100" format="html"><text><![CDATA[<p>deep, profound</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>just, righteous</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>rich, wealthy</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>first, former</p>]]></text></answer>
+  </question>
+  <question type="multichoice">
+    <name><text>Vocab L04 Q08 (ḥatnā)</text></name>
+    <questiontext format="html"><text><![CDATA[<p>What is the meaning of the Syriac word <span style="font-size:1.4em;" dir="rtl">ܚܬܢܐ</span> (<em>ḥatnā</em>)?</p>]]></text></questiontext>
+    <defaultgrade>1.0</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answer fraction="100" format="html"><text><![CDATA[<p>bridegroom, son-in-law</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>completion, perfection</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>step, degree, stairway</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>watching, guardianship</p>]]></text></answer>
+  </question>
+  <question type="multichoice">
+    <name><text>Vocab L04 Q09 (baytā)</text></name>
+    <questiontext format="html"><text><![CDATA[<p>What is the meaning of the Syriac word <span style="font-size:1.4em;" dir="rtl">ܒܝܬܐ</span> (<em>baytā</em>)?</p>]]></text></questiontext>
+    <defaultgrade>1.0</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answer fraction="100" format="html"><text><![CDATA[<p>house</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>light</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>flesh</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>water</p>]]></text></answer>
+  </question>
+  <question type="multichoice">
+    <name><text>Vocab L04 Q10 (bartā)</text></name>
+    <questiontext format="html"><text><![CDATA[<p>What is the meaning of the Syriac word <span style="font-size:1.4em;" dir="rtl">ܒܪܬܐ</span> (<em>bartā</em>)?</p>]]></text></questiontext>
+    <defaultgrade>1.0</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answer fraction="100" format="html"><text><![CDATA[<p>daughter</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>judgment</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>covenant</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>bull, ox</p>]]></text></answer>
+  </question>
+  <question type="category">
+    <category><text>$course$/Vocabulary_Quizzes/Vocab_L05</text></category>
+  </question>
+  <question type="multichoice">
+    <name><text>Vocab L05 Q01 (ʾawkel)</text></name>
+    <questiontext format="html"><text><![CDATA[<p>What is the meaning of the Syriac word <span style="font-size:1.4em;" dir="rtl">ܐܘܟܠ</span> (<em>ʾawkel</em>)?</p>]]></text></questiontext>
+    <defaultgrade>1.0</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answer fraction="100" format="html"><text><![CDATA[<p>to feed</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>to hear</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>to flee</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>to pray</p>]]></text></answer>
+  </question>
+  <question type="multichoice">
+    <name><text>Vocab L05 Q02 (kull)</text></name>
+    <questiontext format="html"><text><![CDATA[<p>What is the meaning of the Syriac word <span style="font-size:1.4em;" dir="rtl">ܟܠ</span> (<em>kull</em>)?</p>]]></text></questiontext>
+    <defaultgrade>1.0</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answer fraction="100" format="html"><text><![CDATA[<p>all, every</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>wood, tree</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>door, gate</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>lip, shore</p>]]></text></answer>
+  </question>
+  <question type="multichoice">
+    <name><text>Vocab L05 Q03 (ʾarmī)</text></name>
+    <questiontext format="html"><text><![CDATA[<p>What is the meaning of the Syriac word <span style="font-size:1.4em;" dir="rtl">ܐܪܡܝ</span> (<em>ʾarmī</em>)?</p>]]></text></questiontext>
+    <defaultgrade>1.0</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answer fraction="100" format="html"><text><![CDATA[<p>to cast, put</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>to draw near</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>to bind, tie</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>to do, make</p>]]></text></answer>
+  </question>
+  <question type="multichoice">
+    <name><text>Vocab L05 Q04 (gabrā)</text></name>
+    <questiontext format="html"><text><![CDATA[<p>What is the meaning of the Syriac word <span style="font-size:1.4em;" dir="rtl">ܓܒܪܐ</span> (<em>gabrā</em>)?</p>]]></text></questiontext>
+    <defaultgrade>1.0</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answer fraction="100" format="html"><text><![CDATA[<p>man</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>God</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>ink</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>sun</p>]]></text></answer>
+  </question>
+  <question type="multichoice">
+    <name><text>Vocab L05 Q05 (ʿammā)</text></name>
+    <questiontext format="html"><text><![CDATA[<p>What is the meaning of the Syriac word <span style="font-size:1.4em;" dir="rtl">ܥܡܐ</span> (<em>ʿammā</em>)?</p>]]></text></questiontext>
+    <defaultgrade>1.0</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answer fraction="100" format="html"><text><![CDATA[<p>people, nation</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>scribe, writer</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>temple, palace</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>place, country</p>]]></text></answer>
+  </question>
+  <question type="multichoice">
+    <name><text>Vocab L05 Q06 (šuddārā)</text></name>
+    <questiontext format="html"><text><![CDATA[<p>What is the meaning of the Syriac word <span style="font-size:1.4em;" dir="rtl">ܫܘܕܪܐ</span> (<em>šuddārā</em>)?</p>]]></text></questiontext>
+    <defaultgrade>1.0</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answer fraction="100" format="html"><text><![CDATA[<p>sending, mission</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>tongue, language</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>enclosure, hedge</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>leader, governor</p>]]></text></answer>
+  </question>
+  <question type="multichoice">
+    <name><text>Vocab L05 Q07 (burktā)</text></name>
+    <questiontext format="html"><text><![CDATA[<p>What is the meaning of the Syriac word <span style="font-size:1.4em;" dir="rtl">ܒܘܪܟܬܐ</span> (<em>burktā</em>)?</p>]]></text></questiontext>
+    <defaultgrade>1.0</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answer fraction="100" format="html"><text><![CDATA[<p>blessing</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>judgment</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>covenant</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>bull, ox</p>]]></text></answer>
+  </question>
+  <question type="multichoice">
+    <name><text>Vocab L05 Q08 (ʾapnī)</text></name>
+    <questiontext format="html"><text><![CDATA[<p>What is the meaning of the Syriac word <span style="font-size:1.4em;" dir="rtl">ܐܦܢܝ</span> (<em>ʾapnī</em>)?</p>]]></text></questiontext>
+    <defaultgrade>1.0</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answer fraction="100" format="html"><text><![CDATA[<p>to turn back, convert</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>to multiply, increase</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>to hand over, deliver</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>blessing (participle)</p>]]></text></answer>
+  </question>
+  <question type="multichoice">
+    <name><text>Vocab L05 Q09 (ʾaḥī)</text></name>
+    <questiontext format="html"><text><![CDATA[<p>What is the meaning of the Syriac word <span style="font-size:1.4em;" dir="rtl">ܐܚܝ</span> (<em>ʾaḥī</em>)?</p>]]></text></questiontext>
+    <defaultgrade>1.0</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answer fraction="100" format="html"><text><![CDATA[<p>to give life, save</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>to loosen, release</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>to entrust, charge</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>to deliver, rescue</p>]]></text></answer>
+  </question>
+  <question type="multichoice">
+    <name><text>Vocab L05 Q10 (kēnūtā)</text></name>
+    <questiontext format="html"><text><![CDATA[<p>What is the meaning of the Syriac word <span style="font-size:1.4em;" dir="rtl">ܟܐܢܘܬܐ</span> (<em>kēnūtā</em>)?</p>]]></text></questiontext>
+    <defaultgrade>1.0</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answer fraction="100" format="html"><text><![CDATA[<p>righteousness, justice</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>completion, perfection</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>step, degree, stairway</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>watching, guardianship</p>]]></text></answer>
+  </question>
+  <question type="category">
+    <category><text>$course$/Vocabulary_Quizzes/Vocab_L06</text></category>
+  </question>
+  <question type="multichoice">
+    <name><text>Vocab L06 Q01 (šabbeḥ)</text></name>
+    <questiontext format="html"><text><![CDATA[<p>What is the meaning of the Syriac word <span style="font-size:1.4em;" dir="rtl">ܫܒܚ</span> (<em>šabbeḥ</em>)?</p>]]></text></questiontext>
+    <defaultgrade>1.0</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answer fraction="100" format="html"><text><![CDATA[<p>to praise, glorify</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>to loosen, release</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>to entrust, charge</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>to give life, save</p>]]></text></answer>
+  </question>
+  <question type="multichoice">
+    <name><text>Vocab L06 Q02 (knūštā)</text></name>
+    <questiontext format="html"><text><![CDATA[<p>What is the meaning of the Syriac word <span style="font-size:1.4em;" dir="rtl">ܟܢܘܫܬܐ</span> (<em>knūštā</em>)?</p>]]></text></questiontext>
+    <defaultgrade>1.0</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answer fraction="100" format="html"><text><![CDATA[<p>synagogue, assembly</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>Law (from Gk Nomos)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>parchment, document</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>Addai (proper name)</p>]]></text></answer>
+  </question>
+  <question type="multichoice">
+    <name><text>Vocab L06 Q03 (pūqdānā)</text></name>
+    <questiontext format="html"><text><![CDATA[<p>What is the meaning of the Syriac word <span style="font-size:1.4em;" dir="rtl">ܦܘܩܕܢܐ</span> (<em>pūqdānā</em>)?</p>]]></text></questiontext>
+    <defaultgrade>1.0</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answer fraction="100" format="html"><text><![CDATA[<p>commandment, decree</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>Law (from Gk Nomos)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>parchment, document</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>Addai (proper name)</p>]]></text></answer>
+  </question>
+  <question type="multichoice">
+    <name><text>Vocab L06 Q04 (sgad)</text></name>
+    <questiontext format="html"><text><![CDATA[<p>What is the meaning of the Syriac word <span style="font-size:1.4em;" dir="rtl">ܣܓܕ</span> (<em>sgad</em>)?</p>]]></text></questiontext>
+    <defaultgrade>1.0</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answer fraction="100" format="html"><text><![CDATA[<p>to bow down, worship</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>to uproot, tear down</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>to bring near, offer</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>to pursue, persecute</p>]]></text></answer>
+  </question>
+  <question type="multichoice">
+    <name><text>Vocab L06 Q05 (ramrem)</text></name>
+    <questiontext format="html"><text><![CDATA[<p>What is the meaning of the Syriac word <span style="font-size:1.4em;" dir="rtl">ܪܡܪܡ</span> (<em>ramrem</em>)?</p>]]></text></questiontext>
+    <defaultgrade>1.0</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answer fraction="100" format="html"><text><![CDATA[<p>to exalt, magnify</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>to leave, forgive</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>to command, order</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>to cry out, shout</p>]]></text></answer>
+  </question>
+  <question type="multichoice">
+    <name><text>Vocab L06 Q06 (segdtā)</text></name>
+    <questiontext format="html"><text><![CDATA[<p>What is the meaning of the Syriac word <span style="font-size:1.4em;" dir="rtl">ܣܓܕܬܐ</span> (<em>segdtā</em>)?</p>]]></text></questiontext>
+    <defaultgrade>1.0</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answer fraction="100" format="html"><text><![CDATA[<p>worship, adoration</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>encounter, meeting</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>holiness, sanctity</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>bark, scale, shell</p>]]></text></answer>
+  </question>
+  <question type="multichoice">
+    <name><text>Vocab L06 Q07 (besmā)</text></name>
+    <questiontext format="html"><text><![CDATA[<p>What is the meaning of the Syriac word <span style="font-size:1.4em;" dir="rtl">ܒܣܡܐ</span> (<em>besmā</em>)?</p>]]></text></questiontext>
+    <defaultgrade>1.0</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answer fraction="100" format="html"><text><![CDATA[<p>incense, fragrance</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>encounter, meeting</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>holiness, sanctity</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>bark, scale, shell</p>]]></text></answer>
+  </question>
+  <question type="multichoice">
+    <name><text>Vocab L06 Q08 (barrek)</text></name>
+    <questiontext format="html"><text><![CDATA[<p>What is the meaning of the Syriac word <span style="font-size:1.4em;" dir="rtl">ܒܪܟ</span> (<em>barrek</em>)?</p>]]></text></questiontext>
+    <defaultgrade>1.0</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answer fraction="100" format="html"><text><![CDATA[<p>to bless</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>to enter</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>to teach</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>to curse</p>]]></text></answer>
+  </question>
+  <question type="multichoice">
+    <name><text>Vocab L06 Q09 (qūrbānā)</text></name>
+    <questiontext format="html"><text><![CDATA[<p>What is the meaning of the Syriac word <span style="font-size:1.4em;" dir="rtl">ܩܘܪܒܢܐ</span> (<em>qūrbānā</em>)?</p>]]></text></questiontext>
+    <defaultgrade>1.0</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answer fraction="100" format="html"><text><![CDATA[<p>offering, sacrifice</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>Law (from Gk Nomos)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>parchment, document</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>Addai (proper name)</p>]]></text></answer>
+  </question>
+  <question type="multichoice">
+    <name><text>Vocab L06 Q10 (kāsā)</text></name>
+    <questiontext format="html"><text><![CDATA[<p>What is the meaning of the Syriac word <span style="font-size:1.4em;" dir="rtl">ܟܣܐ</span> (<em>kāsā</em>)?</p>]]></text></questiontext>
+    <defaultgrade>1.0</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answer fraction="100" format="html"><text><![CDATA[<p>cup, chalice</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>guard, watch</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>heat, warmth</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>voice, sound</p>]]></text></answer>
+  </question>
+  <question type="category">
+    <category><text>$course$/Vocabulary_Quizzes/Vocab_L07</text></category>
+  </question>
+  <question type="multichoice">
+    <name><text>Vocab L07 Q01 (ʾīzaptā)</text></name>
+    <questiontext format="html"><text><![CDATA[<p>What is the meaning of the Syriac word <span style="font-size:1.4em;" dir="rtl">ܝܙܦܬܐ</span> (<em>ʾīzaptā</em>)?</p>]]></text></questiontext>
+    <defaultgrade>1.0</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answer fraction="100" format="html"><text><![CDATA[<p>loan, borrowing</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>Rounded&quot; script</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>fear, reverence</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>witness, martyr</p>]]></text></answer>
+  </question>
+  <question type="multichoice">
+    <name><text>Vocab L07 Q02 (mʿarrtā)</text></name>
+    <questiontext format="html"><text><![CDATA[<p>What is the meaning of the Syriac word <span style="font-size:1.4em;" dir="rtl">ܡܥܪܬܐ</span> (<em>mʿarrtā</em>)?</p>]]></text></questiontext>
+    <defaultgrade>1.0</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answer fraction="100" format="html"><text><![CDATA[<p>cave, den</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>reed, pen</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>way, road</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>knowledge</p>]]></text></answer>
+  </question>
+  <question type="multichoice">
+    <name><text>Vocab L07 Q03 (qūrā)</text></name>
+    <questiontext format="html"><text><![CDATA[<p>What is the meaning of the Syriac word <span style="font-size:1.4em;" dir="rtl">ܩܘܪܐ</span> (<em>qūrā</em>)?</p>]]></text></questiontext>
+    <defaultgrade>1.0</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answer fraction="100" format="html"><text><![CDATA[<p>cold</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>John</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>king</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>bone</p>]]></text></answer>
+  </question>
+  <question type="multichoice">
+    <name><text>Vocab L07 Q04 (mawhabtā)</text></name>
+    <questiontext format="html"><text><![CDATA[<p>What is the meaning of the Syriac word <span style="font-size:1.4em;" dir="rtl">ܡܘܗܒܬܐ</span> (<em>mawhabtā</em>)?</p>]]></text></questiontext>
+    <defaultgrade>1.0</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answer fraction="100" format="html"><text><![CDATA[<p>gift, present</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>oil, ointment</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>poverty, want</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>opening, door</p>]]></text></answer>
+  </question>
+  <question type="multichoice">
+    <name><text>Vocab L07 Q05 (ʾetā)</text></name>
+    <questiontext format="html"><text><![CDATA[<p>What is the meaning of the Syriac word <span style="font-size:1.4em;" dir="rtl">ܐܬܐ</span> (<em>ʾetā</em>)?</p>]]></text></questiontext>
+    <defaultgrade>1.0</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answer fraction="100" format="html"><text><![CDATA[<p>to come</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>to hear</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>to flee</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>to feed</p>]]></text></answer>
+  </question>
+  <question type="multichoice">
+    <name><text>Vocab L07 Q06 (ya(h)b)</text></name>
+    <questiontext format="html"><text><![CDATA[<p>What is the meaning of the Syriac word <span style="font-size:1.4em;" dir="rtl">ܝܗܒ</span> (<em>ya(h)b</em>)?</p>]]></text></questiontext>
+    <defaultgrade>1.0</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answer fraction="100" format="html"><text><![CDATA[<p>to give</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>to hear</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>to flee</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>to feed</p>]]></text></answer>
+  </question>
+  <question type="multichoice">
+    <name><text>Vocab L07 Q07 (ʿūdrānā)</text></name>
+    <questiontext format="html"><text><![CDATA[<p>What is the meaning of the Syriac word <span style="font-size:1.4em;" dir="rtl">ܥܘܕܪܢܐ</span> (<em>ʿūdrānā</em>)?</p>]]></text></questiontext>
+    <defaultgrade>1.0</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answer fraction="100" format="html"><text><![CDATA[<p>help, aid</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>reed, pen</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>way, road</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>knowledge</p>]]></text></answer>
+  </question>
+  <question type="multichoice">
+    <name><text>Vocab L07 Q08 (ʾemar)</text></name>
+    <questiontext format="html"><text><![CDATA[<p>What is the meaning of the Syriac word <span style="font-size:1.4em;" dir="rtl">ܐܡܪ</span> (<em>ʾemar</em>)?</p>]]></text></questiontext>
+    <defaultgrade>1.0</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answer fraction="100" format="html"><text><![CDATA[<p>to say</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>to see</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>to eat</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>to die</p>]]></text></answer>
+  </question>
+  <question type="multichoice">
+    <name><text>Vocab L07 Q09 (nyāḥā)</text></name>
+    <questiontext format="html"><text><![CDATA[<p>What is the meaning of the Syriac word <span style="font-size:1.4em;" dir="rtl">ܢܝܚܐ</span> (<em>nyāḥā</em>)?</p>]]></text></questiontext>
+    <defaultgrade>1.0</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answer fraction="100" format="html"><text><![CDATA[<p>rest, tranquility</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>Human, son of man</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>garment, clothing</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>capture, grasping</p>]]></text></answer>
+  </question>
+  <question type="multichoice">
+    <name><text>Vocab L07 Q10 (ḥyā)</text></name>
+    <questiontext format="html"><text><![CDATA[<p>What is the meaning of the Syriac word <span style="font-size:1.4em;" dir="rtl">ܚܝܐ</span> (<em>ḥyā</em>)?</p>]]></text></questiontext>
+    <defaultgrade>1.0</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answer fraction="100" format="html"><text><![CDATA[<p>to live</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>to hear</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>to flee</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>to feed</p>]]></text></answer>
+  </question>
+  <question type="category">
+    <category><text>$course$/Vocabulary_Quizzes/Vocab_L08</text></category>
+  </question>
+  <question type="multichoice">
+    <name><text>Vocab L08 Q01 (yadʿā)</text></name>
+    <questiontext format="html"><text><![CDATA[<p>What is the meaning of the Syriac word <span style="font-size:1.4em;" dir="rtl">ܝܕܥܐ</span> (<em>yadʿā</em>)?</p>]]></text></questiontext>
+    <defaultgrade>1.0</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answer fraction="100" format="html"><text><![CDATA[<p>acquaintance, knowledge</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>completeness, agreement</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>openness, manifestation</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>captivity, captive (f.)</p>]]></text></answer>
+  </question>
+  <question type="multichoice">
+    <name><text>Vocab L08 Q02 (pīrā)</text></name>
+    <questiontext format="html"><text><![CDATA[<p>What is the meaning of the Syriac word <span style="font-size:1.4em;" dir="rtl">ܦܐܪܐ</span> (<em>pīrā</em>)?</p>]]></text></questiontext>
+    <defaultgrade>1.0</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answer fraction="100" format="html"><text><![CDATA[<p>fruit</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>light</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>flesh</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>water</p>]]></text></answer>
+  </question>
+  <question type="multichoice">
+    <name><text>Vocab L08 Q03 (ʿdammā)</text></name>
+    <questiontext format="html"><text><![CDATA[<p>What is the meaning of the Syriac word <span style="font-size:1.4em;" dir="rtl">ܥܕܡܐ</span> (<em>ʿdammā</em>)?</p>]]></text></questiontext>
+    <defaultgrade>1.0</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answer fraction="100" format="html"><text><![CDATA[<p>until, as far as</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>tongue, language</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>enclosure, hedge</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>leader, governor</p>]]></text></answer>
+  </question>
+  <question type="multichoice">
+    <name><text>Vocab L08 Q04 (qṭal)</text></name>
+    <questiontext format="html"><text><![CDATA[<p>What is the meaning of the Syriac word <span style="font-size:1.4em;" dir="rtl">ܩܛܠ</span> (<em>qṭal</em>)?</p>]]></text></questiontext>
+    <defaultgrade>1.0</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answer fraction="100" format="html"><text><![CDATA[<p>to kill</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>to hear</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>to flee</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>to feed</p>]]></text></answer>
+  </question>
+  <question type="multichoice">
+    <name><text>Vocab L08 Q05 (ʿerbā)</text></name>
+    <questiontext format="html"><text><![CDATA[<p>What is the meaning of the Syriac word <span style="font-size:1.4em;" dir="rtl">ܥܪܒܐ</span> (<em>ʿerbā</em>)?</p>]]></text></questiontext>
+    <defaultgrade>1.0</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answer fraction="100" format="html"><text><![CDATA[<p>sheep</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>light</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>flesh</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>water</p>]]></text></answer>
+  </question>
+  <question type="multichoice">
+    <name><text>Vocab L08 Q06 (ḥayūtā)</text></name>
+    <questiontext format="html"><text><![CDATA[<p>What is the meaning of the Syriac word <span style="font-size:1.4em;" dir="rtl">ܚܝܘܬܐ</span> (<em>ḥayūtā</em>)?</p>]]></text></questiontext>
+    <defaultgrade>1.0</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answer fraction="100" format="html"><text><![CDATA[<p>animal, beast, life</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>Law (from Gk Nomos)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>parchment, document</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>Addai (proper name)</p>]]></text></answer>
+  </question>
+  <question type="multichoice">
+    <name><text>Vocab L08 Q07 (kbar)</text></name>
+    <questiontext format="html"><text><![CDATA[<p>What is the meaning of the Syriac word <span style="font-size:1.4em;" dir="rtl">ܟܒܪ</span> (<em>kbar</em>)?</p>]]></text></questiontext>
+    <defaultgrade>1.0</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answer fraction="100" format="html"><text><![CDATA[<p>perhaps, already</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>tongue, language</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>enclosure, hedge</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>leader, governor</p>]]></text></answer>
+  </question>
+  <question type="multichoice">
+    <name><text>Vocab L08 Q08 (gzar)</text></name>
+    <questiontext format="html"><text><![CDATA[<p>What is the meaning of the Syriac word <span style="font-size:1.4em;" dir="rtl">ܓܙܪ</span> (<em>gzar</em>)?</p>]]></text></questiontext>
+    <defaultgrade>1.0</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answer fraction="100" format="html"><text><![CDATA[<p>to decree, cut, determine</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>to separate, distinguish</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>to illuminate, enlighten</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>to cling, cleave, adhere</p>]]></text></answer>
+  </question>
+  <question type="multichoice">
+    <name><text>Vocab L08 Q09 (ʾen)</text></name>
+    <questiontext format="html"><text><![CDATA[<p>What is the meaning of the Syriac word <span style="font-size:1.4em;" dir="rtl">ܐܢ</span> (<em>ʾen</em>)?</p>]]></text></questiontext>
+    <defaultgrade>1.0</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answer fraction="100" format="html"><text><![CDATA[<p>if</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>We</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>God</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>ink</p>]]></text></answer>
+  </question>
+  <question type="multichoice">
+    <name><text>Vocab L08 Q10 (pāraḥtā)</text></name>
+    <questiontext format="html"><text><![CDATA[<p>What is the meaning of the Syriac word <span style="font-size:1.4em;" dir="rtl">ܦܪܚܬܐ</span> (<em>pāraḥtā</em>)?</p>]]></text></questiontext>
+    <defaultgrade>1.0</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answer fraction="100" format="html"><text><![CDATA[<p>bird</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>John</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>king</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>bone</p>]]></text></answer>
+  </question>
+  <question type="category">
+    <category><text>$course$/Vocabulary_Quizzes/Vocab_L09</text></category>
+  </question>
+  <question type="multichoice">
+    <name><text>Vocab L09 Q01 (šīšaltā)</text></name>
+    <questiontext format="html"><text><![CDATA[<p>What is the meaning of the Syriac word <span style="font-size:1.4em;" dir="rtl">ܫܫܠܬܐ</span> (<em>šīšaltā</em>)?</p>]]></text></questiontext>
+    <defaultgrade>1.0</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answer fraction="100" format="html"><text><![CDATA[<p>chain</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>light</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>flesh</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>water</p>]]></text></answer>
+  </question>
+  <question type="multichoice">
+    <name><text>Vocab L09 Q02 (mṣā)</text></name>
+    <questiontext format="html"><text><![CDATA[<p>What is the meaning of the Syriac word <span style="font-size:1.4em;" dir="rtl">ܡܨܐ</span> (<em>mṣā</em>)?</p>]]></text></questiontext>
+    <defaultgrade>1.0</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answer fraction="100" format="html"><text><![CDATA[<p>to be able, can</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>to seat, settle</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>to save, redeem</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>to pierce, stab</p>]]></text></answer>
+  </question>
+  <question type="multichoice">
+    <name><text>Vocab L09 Q03 (nūrā)</text></name>
+    <questiontext format="html"><text><![CDATA[<p>What is the meaning of the Syriac word <span style="font-size:1.4em;" dir="rtl">ܢܘܪܐ</span> (<em>nūrā</em>)?</p>]]></text></questiontext>
+    <defaultgrade>1.0</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answer fraction="100" format="html"><text><![CDATA[<p>fire</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>John</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>king</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>bone</p>]]></text></answer>
+  </question>
+  <question type="multichoice">
+    <name><text>Vocab L09 Q04 (ṣbā)</text></name>
+    <questiontext format="html"><text><![CDATA[<p>What is the meaning of the Syriac word <span style="font-size:1.4em;" dir="rtl">ܨܒܐ</span> (<em>ṣbā</em>)?</p>]]></text></questiontext>
+    <defaultgrade>1.0</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answer fraction="100" format="html"><text><![CDATA[<p>to wish, will</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>to give birth</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>to bring down</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>to make known</p>]]></text></answer>
+  </question>
+  <question type="multichoice">
+    <name><text>Vocab L09 Q05 (rmā)</text></name>
+    <questiontext format="html"><text><![CDATA[<p>What is the meaning of the Syriac word <span style="font-size:1.4em;" dir="rtl">ܪܡܐ</span> (<em>rmā</em>)?</p>]]></text></questiontext>
+    <defaultgrade>1.0</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answer fraction="100" format="html"><text><![CDATA[<p>to throw, cast</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>to keep, guard</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>to rise, stand</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>to speak, talk</p>]]></text></answer>
+  </question>
+  <question type="multichoice">
+    <name><text>Vocab L09 Q06 (zʿaq)</text></name>
+    <questiontext format="html"><text><![CDATA[<p>What is the meaning of the Syriac word <span style="font-size:1.4em;" dir="rtl">ܙܥܩ</span> (<em>zʿaq</em>)?</p>]]></text></questiontext>
+    <defaultgrade>1.0</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answer fraction="100" format="html"><text><![CDATA[<p>to cry out, shout</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>to leave, forgive</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>to exalt, magnify</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>to command, order</p>]]></text></answer>
+  </question>
+  <question type="multichoice">
+    <name><text>Vocab L09 Q07 (rdap)</text></name>
+    <questiontext format="html"><text><![CDATA[<p>What is the meaning of the Syriac word <span style="font-size:1.4em;" dir="rtl">ܪܕܦ</span> (<em>rdap</em>)?</p>]]></text></questiontext>
+    <defaultgrade>1.0</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answer fraction="100" format="html"><text><![CDATA[<p>to pursue, persecute</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>to uproot, tear down</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>to bring near, offer</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>to bow down, worship</p>]]></text></answer>
+  </question>
+  <question type="multichoice">
+    <name><text>Vocab L09 Q08 (ʾesar)</text></name>
+    <questiontext format="html"><text><![CDATA[<p>What is the meaning of the Syriac word <span style="font-size:1.4em;" dir="rtl">ܐܣܪ</span> (<em>ʾesar</em>)?</p>]]></text></questiontext>
+    <defaultgrade>1.0</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answer fraction="100" format="html"><text><![CDATA[<p>to bind, tie</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>to draw near</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>to cast, put</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>to do, make</p>]]></text></answer>
+  </question>
+  <question type="multichoice">
+    <name><text>Vocab L09 Q09 (ʾesṭraṭyōṭā)</text></name>
+    <questiontext format="html"><text><![CDATA[<p>What is the meaning of the Syriac word <span style="font-size:1.4em;" dir="rtl">ܐܣܛܪܛܝܘܛܐ</span> (<em>ʾesṭraṭyōṭā</em>)?</p>]]></text></questiontext>
+    <defaultgrade>1.0</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answer fraction="100" format="html"><text><![CDATA[<p>soldier</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>kingdom</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>village</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>leprosy</p>]]></text></answer>
+  </question>
+  <question type="multichoice">
+    <name><text>Vocab L09 Q10 (ṣlap)</text></name>
+    <questiontext format="html"><text><![CDATA[<p>What is the meaning of the Syriac word <span style="font-size:1.4em;" dir="rtl">ܨܠܦ</span> (<em>ṣlap</em>)?</p>]]></text></questiontext>
+    <defaultgrade>1.0</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answer fraction="100" format="html"><text><![CDATA[<p>to wound, bruise, split</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>to confess, give thanks</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>to condemn, make guilty</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>to grow strong, prevail</p>]]></text></answer>
+  </question>
+  <question type="category">
+    <category><text>$course$/Vocabulary_Quizzes/Vocab_L10</text></category>
+  </question>
+  <question type="multichoice">
+    <name><text>Vocab L10 Q01 (ḥayyeb)</text></name>
+    <questiontext format="html"><text><![CDATA[<p>What is the meaning of the Syriac word <span style="font-size:1.4em;" dir="rtl">ܚܝܒ</span> (<em>ḥayyeb</em>)?</p>]]></text></questiontext>
+    <defaultgrade>1.0</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answer fraction="100" format="html"><text><![CDATA[<p>to condemn, make guilty</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>to wound, bruise, split</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>to confess, give thanks</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>to grow strong, prevail</p>]]></text></answer>
+  </question>
+  <question type="multichoice">
+    <name><text>Vocab L10 Q02 (dḥel)</text></name>
+    <questiontext format="html"><text><![CDATA[<p>What is the meaning of the Syriac word <span style="font-size:1.4em;" dir="rtl">ܕܚܠ</span> (<em>dḥel</em>)?</p>]]></text></questiontext>
+    <defaultgrade>1.0</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answer fraction="100" format="html"><text><![CDATA[<p>to fear, be afraid</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>to loosen, release</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>to entrust, charge</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>to give life, save</p>]]></text></answer>
+  </question>
+  <question type="multichoice">
+    <name><text>Vocab L10 Q03 (nhar)</text></name>
+    <questiontext format="html"><text><![CDATA[<p>What is the meaning of the Syriac word <span style="font-size:1.4em;" dir="rtl">ܢܗܪ</span> (<em>nhar</em>)?</p>]]></text></questiontext>
+    <defaultgrade>1.0</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answer fraction="100" format="html"><text><![CDATA[<p>to shine, give light</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>to uproot, tear down</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>to bring near, offer</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>to bow down, worship</p>]]></text></answer>
+  </question>
+  <question type="multichoice">
+    <name><text>Vocab L10 Q04 (ḥṭītā)</text></name>
+    <questiontext format="html"><text><![CDATA[<p>What is the meaning of the Syriac word <span style="font-size:1.4em;" dir="rtl">ܚܛܝܬܐ</span> (<em>ḥṭītā</em>)?</p>]]></text></questiontext>
+    <defaultgrade>1.0</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answer fraction="100" format="html"><text><![CDATA[<p>sin</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>God</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>ink</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>sun</p>]]></text></answer>
+  </question>
+  <question type="multichoice">
+    <name><text>Vocab L10 Q05 (ʿesbā)</text></name>
+    <questiontext format="html"><text><![CDATA[<p>What is the meaning of the Syriac word <span style="font-size:1.4em;" dir="rtl">ܥܣܒܐ</span> (<em>ʿesbā</em>)?</p>]]></text></questiontext>
+    <defaultgrade>1.0</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answer fraction="100" format="html"><text><![CDATA[<p>grass, herb</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>earth, land</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>stone, rock</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>word, Logos</p>]]></text></answer>
+  </question>
+  <question type="multichoice">
+    <name><text>Vocab L10 Q06 (ṭrad)</text></name>
+    <questiontext format="html"><text><![CDATA[<p>What is the meaning of the Syriac word <span style="font-size:1.4em;" dir="rtl">ܛܪܕ</span> (<em>ṭrad</em>)?</p>]]></text></questiontext>
+    <defaultgrade>1.0</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answer fraction="100" format="html"><text><![CDATA[<p>to drive out, expel</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>to proclaim, preach</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>to testify, witness</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>to rejoice, be glad</p>]]></text></answer>
+  </question>
+  <question type="multichoice">
+    <name><text>Vocab L10 Q07 (ʾarmlūtā)</text></name>
+    <questiontext format="html"><text><![CDATA[<p>What is the meaning of the Syriac word <span style="font-size:1.4em;" dir="rtl">ܐܪܡܠܘܬܐ</span> (<em>ʾarmlūtā</em>)?</p>]]></text></questiontext>
+    <defaultgrade>1.0</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answer fraction="100" format="html"><text><![CDATA[<p>widowhood</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>reed, pen</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>way, road</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>knowledge</p>]]></text></answer>
+  </question>
+  <question type="multichoice">
+    <name><text>Vocab L10 Q08 (praq)</text></name>
+    <questiontext format="html"><text><![CDATA[<p>What is the meaning of the Syriac word <span style="font-size:1.4em;" dir="rtl">ܦܪܩ</span> (<em>praq</em>)?</p>]]></text></questiontext>
+    <defaultgrade>1.0</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answer fraction="100" format="html"><text><![CDATA[<p>to save, redeem</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>to seat, settle</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>to be able, can</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>to pierce, stab</p>]]></text></answer>
+  </question>
+  <question type="multichoice">
+    <name><text>Vocab L10 Q09 (mlā)</text></name>
+    <questiontext format="html"><text><![CDATA[<p>What is the meaning of the Syriac word <span style="font-size:1.4em;" dir="rtl">ܡܠܐ</span> (<em>mlā</em>)?</p>]]></text></questiontext>
+    <defaultgrade>1.0</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answer fraction="100" format="html"><text><![CDATA[<p>to fill, be full</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>to ascend, go up</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>to find, be able</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>to destroy, lose</p>]]></text></answer>
+  </question>
+  <question type="multichoice">
+    <name><text>Vocab L10 Q10 (ʾarīm)</text></name>
+    <questiontext format="html"><text><![CDATA[<p>What is the meaning of the Syriac word <span style="font-size:1.4em;" dir="rtl">ܐܪܝܡ</span> (<em>ʾarīm</em>)?</p>]]></text></questiontext>
+    <defaultgrade>1.0</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answer fraction="100" format="html"><text><![CDATA[<p>to exalt, lift up</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>to leave, forgive</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>to exalt, magnify</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>to command, order</p>]]></text></answer>
+  </question>
+  <question type="category">
+    <category><text>$course$/Vocabulary_Quizzes/Vocab_L11</text></category>
+  </question>
+  <question type="multichoice">
+    <name><text>Vocab L11 Q01 (šqal)</text></name>
+    <questiontext format="html"><text><![CDATA[<p>What is the meaning of the Syriac word <span style="font-size:1.4em;" dir="rtl">ܫܩܠ</span> (<em>šqal</em>)?</p>]]></text></questiontext>
+    <defaultgrade>1.0</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answer fraction="100" format="html"><text><![CDATA[<p>to take, lift, carry</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>to uproot, tear down</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>to bring near, offer</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>to bow down, worship</p>]]></text></answer>
+  </question>
+  <question type="multichoice">
+    <name><text>Vocab L11 Q02 (psaq)</text></name>
+    <questiontext format="html"><text><![CDATA[<p>What is the meaning of the Syriac word <span style="font-size:1.4em;" dir="rtl">ܦܣܩ</span> (<em>psaq</em>)?</p>]]></text></questiontext>
+    <defaultgrade>1.0</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answer fraction="100" format="html"><text><![CDATA[<p>to cut off, decide, decree</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>to draw up (water), rescue</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>to decree, cut, determine</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>to withhold, forbid, hinder</p>]]></text></answer>
+  </question>
+  <question type="multichoice">
+    <name><text>Vocab L11 Q03 (mawtā)</text></name>
+    <questiontext format="html"><text><![CDATA[<p>What is the meaning of the Syriac word <span style="font-size:1.4em;" dir="rtl">ܡܘܬܐ</span> (<em>mawtā</em>)?</p>]]></text></questiontext>
+    <defaultgrade>1.0</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answer fraction="100" format="html"><text><![CDATA[<p>death</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>light</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>flesh</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>water</p>]]></text></answer>
+  </question>
+  <question type="multichoice">
+    <name><text>Vocab L11 Q04 (mraḥmānūtā)</text></name>
+    <questiontext format="html"><text><![CDATA[<p>What is the meaning of the Syriac word <span style="font-size:1.4em;" dir="rtl">ܡܪܚܡܢܘܬܐ</span> (<em>mraḥmānūtā</em>)?</p>]]></text></questiontext>
+    <defaultgrade>1.0</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answer fraction="100" format="html"><text><![CDATA[<p>mercy, compassion, alms</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>completeness, agreement</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>openness, manifestation</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>captivity, captive (f.)</p>]]></text></answer>
+  </question>
+  <question type="multichoice">
+    <name><text>Vocab L11 Q05 (nuqqāyā)</text></name>
+    <questiontext format="html"><text><![CDATA[<p>What is the meaning of the Syriac word <span style="font-size:1.4em;" dir="rtl">ܢܘܩܝܐ</span> (<em>nuqqāyā</em>)?</p>]]></text></questiontext>
+    <defaultgrade>1.0</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answer fraction="100" format="html"><text><![CDATA[<p>libation, drink-offering</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>interpreter, commentator</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>steadfastness, constancy</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>completeness, agreement</p>]]></text></answer>
+  </question>
+  <question type="multichoice">
+    <name><text>Vocab L11 Q06 (ḥṭā)</text></name>
+    <questiontext format="html"><text><![CDATA[<p>What is the meaning of the Syriac word <span style="font-size:1.4em;" dir="rtl">ܚܛܐ</span> (<em>ḥṭā</em>)?</p>]]></text></questiontext>
+    <defaultgrade>1.0</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answer fraction="100" format="html"><text><![CDATA[<p>to sin</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>to see</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>to eat</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>to say</p>]]></text></answer>
+  </question>
+  <question type="multichoice">
+    <name><text>Vocab L11 Q07 (pdaʿ)</text></name>
+    <questiontext format="html"><text><![CDATA[<p>What is the meaning of the Syriac word <span style="font-size:1.4em;" dir="rtl">ܦܕܥ</span> (<em>pdaʿ</em>)?</p>]]></text></questiontext>
+    <defaultgrade>1.0</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answer fraction="100" format="html"><text><![CDATA[<p>to wound, crush</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>to seat, settle</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>to be able, can</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>to save, redeem</p>]]></text></answer>
+  </question>
+  <question type="multichoice">
+    <name><text>Vocab L11 Q08 (gdar)</text></name>
+    <questiontext format="html"><text><![CDATA[<p>What is the meaning of the Syriac word <span style="font-size:1.4em;" dir="rtl">ܓܕܪ</span> (<em>gdar</em>)?</p>]]></text></questiontext>
+    <defaultgrade>1.0</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answer fraction="100" format="html"><text><![CDATA[<p>to fence, hedge in</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>to loosen, release</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>to entrust, charge</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>to give life, save</p>]]></text></answer>
+  </question>
+  <question type="multichoice">
+    <name><text>Vocab L11 Q09 (mḥā)</text></name>
+    <questiontext format="html"><text><![CDATA[<p>What is the meaning of the Syriac word <span style="font-size:1.4em;" dir="rtl">ܡܚܐ</span> (<em>mḥā</em>)?</p>]]></text></questiontext>
+    <defaultgrade>1.0</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answer fraction="100" format="html"><text><![CDATA[<p>to strike, smite</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>to ascend, go up</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>to find, be able</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>to destroy, lose</p>]]></text></answer>
+  </question>
+  <question type="multichoice">
+    <name><text>Vocab L11 Q10 (šetyā)</text></name>
+    <questiontext format="html"><text><![CDATA[<p>What is the meaning of the Syriac word <span style="font-size:1.4em;" dir="rtl">ܫܬܝܐ</span> (<em>šetyā</em>)?</p>]]></text></questiontext>
+    <defaultgrade>1.0</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answer fraction="100" format="html"><text><![CDATA[<p>drink, drinking</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>Rounded&quot; script</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>fear, reverence</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>witness, martyr</p>]]></text></answer>
+  </question>
+  <question type="category">
+    <category><text>$course$/Vocabulary_Quizzes/Vocab_L12</text></category>
+  </question>
+  <question type="multichoice">
+    <name><text>Vocab L12 Q01 (hānōn)</text></name>
+    <questiontext format="html"><text><![CDATA[<p>What is the meaning of the Syriac word <span style="font-size:1.4em;" dir="rtl">ܗܢܘܢ</span> (<em>hānōn</em>)?</p>]]></text></questiontext>
+    <defaultgrade>1.0</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answer fraction="100" format="html"><text><![CDATA[<p>those (m)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>reed, pen</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>evil, bad</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>way, road</p>]]></text></answer>
+  </question>
+  <question type="multichoice">
+    <name><text>Vocab L12 Q02 (ḥešūkā)</text></name>
+    <questiontext format="html"><text><![CDATA[<p>What is the meaning of the Syriac word <span style="font-size:1.4em;" dir="rtl">ܚܫܘܟܐ</span> (<em>ḥešūkā</em>)?</p>]]></text></questiontext>
+    <defaultgrade>1.0</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answer fraction="100" format="html"><text><![CDATA[<p>darkness</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>judgment</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>covenant</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>bull, ox</p>]]></text></answer>
+  </question>
+  <question type="multichoice">
+    <name><text>Vocab L12 Q03 (tlītāyā)</text></name>
+    <questiontext format="html"><text><![CDATA[<p>What is the meaning of the Syriac word <span style="font-size:1.4em;" dir="rtl">ܬܠܝܬܝܐ</span> (<em>tlītāyā</em>)?</p>]]></text></questiontext>
+    <defaultgrade>1.0</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answer fraction="100" format="html"><text><![CDATA[<p>third</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>good</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>second</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>new</p>]]></text></answer>
+  </question>
+  <question type="multichoice">
+    <name><text>Vocab L12 Q04 (hāy)</text></name>
+    <questiontext format="html"><text><![CDATA[<p>What is the meaning of the Syriac word <span style="font-size:1.4em;" dir="rtl">ܗܝ</span> (<em>hāy</em>)?</p>]]></text></questiontext>
+    <defaultgrade>1.0</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answer fraction="100" format="html"><text><![CDATA[<p>that (f)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>judgment</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>They (f)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>They (m)</p>]]></text></answer>
+  </question>
+  <question type="multichoice">
+    <name><text>Vocab L12 Q05 (ʾaykannā)</text></name>
+    <questiontext format="html"><text><![CDATA[<p>What is the meaning of the Syriac word <span style="font-size:1.4em;" dir="rtl">ܐܝܟܢܐ</span> (<em>ʾaykannā</em>)?</p>]]></text></questiontext>
+    <defaultgrade>1.0</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answer fraction="100" format="html"><text><![CDATA[<p>how, in what manner</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>Law (from Gk Nomos)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>parchment, document</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>Addai (proper name)</p>]]></text></answer>
+  </question>
+  <question type="multichoice">
+    <name><text>Vocab L12 Q06 (šrārā)</text></name>
+    <questiontext format="html"><text><![CDATA[<p>What is the meaning of the Syriac word <span style="font-size:1.4em;" dir="rtl">ܫܪܪܐ</span> (<em>šrārā</em>)?</p>]]></text></questiontext>
+    <defaultgrade>1.0</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answer fraction="100" format="html"><text><![CDATA[<p>truth, firmness</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>Rounded&quot; script</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>fear, reverence</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>witness, martyr</p>]]></text></answer>
+  </question>
+  <question type="multichoice">
+    <name><text>Vocab L12 Q07 (šlaḥ)</text></name>
+    <questiontext format="html"><text><![CDATA[<p>What is the meaning of the Syriac word <span style="font-size:1.4em;" dir="rtl">ܫܠܚ</span> (<em>šlaḥ</em>)?</p>]]></text></questiontext>
+    <defaultgrade>1.0</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answer fraction="100" format="html"><text><![CDATA[<p>to strip off, send</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>to loosen, release</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>to entrust, charge</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>to give life, save</p>]]></text></answer>
+  </question>
+  <question type="multichoice">
+    <name><text>Vocab L12 Q08 (hākannā)</text></name>
+    <questiontext format="html"><text><![CDATA[<p>What is the meaning of the Syriac word <span style="font-size:1.4em;" dir="rtl">ܗܟܢܐ</span> (<em>hākannā</em>)?</p>]]></text></questiontext>
+    <defaultgrade>1.0</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answer fraction="100" format="html"><text><![CDATA[<p>thus, so</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>judgment</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>They (f)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>They (m)</p>]]></text></answer>
+  </question>
+  <question type="multichoice">
+    <name><text>Vocab L12 Q09 (hādē)</text></name>
+    <questiontext format="html"><text><![CDATA[<p>What is the meaning of the Syriac word <span style="font-size:1.4em;" dir="rtl">ܗܕܐ</span> (<em>hādē</em>)?</p>]]></text></questiontext>
+    <defaultgrade>1.0</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answer fraction="100" format="html"><text><![CDATA[<p>this (f)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>judgment</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>They (f)</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>They (m)</p>]]></text></answer>
+  </question>
+  <question type="multichoice">
+    <name><text>Vocab L12 Q10 (qadmāyā)</text></name>
+    <questiontext format="html"><text><![CDATA[<p>What is the meaning of the Syriac word <span style="font-size:1.4em;" dir="rtl">ܩܕܡܝܐ</span> (<em>qadmāyā</em>)?</p>]]></text></questiontext>
+    <defaultgrade>1.0</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answer fraction="100" format="html"><text><![CDATA[<p>first, former</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>rich, wealthy</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>Great, large</p>]]></text></answer>
+    <answer fraction="0" format="html"><text><![CDATA[<p>mighty, hero</p>]]></text></answer>
+  </question>
+</quiz>
